@@ -47,7 +47,6 @@
 ./media/images/book-39/2017-12-22-6632.webp
 ./media/images/uncollected/2025-04-18-7503.webp
 ./media/images/uncollected/2025-03-28-1967.webp
-./media/images/book-35/2026-09-27-3144.webp
 ./media/images/uncollected/2025-01-10-7084.webp
 ./media/images/uncollected/2023-03-08-3848.webp
 ./media/images/uncollected/2020-08-04-3020.webp
@@ -57,9 +56,7 @@
 ./media/images/uncollected/2025-08-08-1794.webp
 ./media/images/uncollected/2024-08-06-1493.webp
 ./media/images/uncollected/2020-05-27-4727.webp
-./media/images/book-35/2020-12-28-3188.webp
 ./media/images/uncollected/2020-07-17-5528.webp
-./media/images/book-37/2014-04-03-7932.webp
 ./media/images/book-13/2018-09-26-3571.webp
 ./media/images/book-39/2016-11-18-4907.webp
 ./media/images/book-41/2018-01-23-6457.webp
@@ -70,8 +67,6 @@
 ./media/images/book-48/2020-04-05-4803.webp
 ./media/images/book-25/2019-10-01-5489.webp
 ./media/images/uncollected/2020-01-23-5694.webp
-./media/images/book-35/2019-01-17-3929.webp
-./media/images/book-37/2014-05-20-3530.webp
 ./media/images/uncollected/2025-05-17-2329.webp
 ./media/images/book-40/2016-08-17-6722.webp
 ./media/images/uncollected/2023-06-06-2158.webp
@@ -104,8 +99,8 @@
 ./media/images/uncollected/2023-02-14-3222.webp
 ./media/images/book-49/2022-04-05-1888.webp
 ./media/images/uncollected/2019-04-24-4124.webp
+./media/images/new/2007-12-22-1486.webp
 ./media/images/book-41/2017-04-21-4244.webp
-./media/images/book-35/2010-01-09-2852.webp
 ./media/images/book-39/2018-03-21-7926.webp
 ./media/images/book-41/2014-04-03-8848.webp
 ./media/images/book-21/2020-01-15-6809.webp
@@ -130,7 +125,6 @@
 ./media/images/uncollected/2025-05-31-7397.webp
 ./media/images/uncollected/2024-07-04-1957.webp
 ./media/images/uncollected/2020-07-29-6119.webp
-./media/images/book-35/2006-08-23-984.webp
 ./media/images/uncollected/2025-12-19-2444.webp
 ./media/images/uncollected/2025-08-04-2543.webp
 ./media/images/book-47/2017-08-24-4859.webp
@@ -138,8 +132,11 @@
 ./media/images/book-25/2018-08-07-5176.webp
 ./media/images/uncollected/2020-11-05-3866.webp
 ./media/images/pro-ai/2026-05-10-1986.webp
+./media/images/new/2010-01-07-2593.webp
 ./media/images/uncollected/2019-10-09-4203.webp
 ./media/images/book-40/2018-10-10-5266.webp
+./media/images/new/2007-11-24-2551.webp
+./media/images/new/2006-05-26-1139.webp
 ./media/images/uncollected/2025-07-18-2248.webp
 ./media/images/uncollected/2020-07-07-8232.webp
 ./media/images/uncollected/2024-02-21-2944.webp
@@ -177,6 +174,7 @@
 ./media/images/uncollected/2019-10-01-6492.webp
 ./media/images/uncollected/2026-11-21-2326.webp
 ./media/images/uncollected/2025-08-05-3274.webp
+./media/images/new/2017-08-24-9773.webp
 ./media/images/uncollected/2023-11-23-2970.webp
 ./media/images/uncollected/2019-09-12-2574.webp
 ./media/images/book-47/2020-01-29-4207.webp
@@ -191,6 +189,7 @@
 ./media/images/book-49/2022-03-28-6204.webp
 ./media/images/book-21/2019-12-17-5457.webp
 ./media/images/book-49/2022-07-21-2687.webp
+./media/images/new/2009-11-26-3083.webp
 ./media/images/book-13/2023-10-23-2258.webp
 ./media/images/uncollected/2018-10-12-5178.webp
 ./media/images/uncollected/2018-11-01-4532.webp
@@ -201,6 +200,7 @@
 ./media/images/book-42/2020-01-23-3078.webp
 ./media/images/uncollected/2020-04-02-6173.webp
 ./media/images/uncollected/2026-10-09-5922.webp
+./media/images/new/2008-04-25-944.webp
 ./media/images/pro-ai/2026-03-31-3799.webp
 ./media/images/uncollected/2026-10-02-2517.webp
 ./media/images/pro-ai/2026-10-08-1665.webp
@@ -228,7 +228,6 @@
 ./media/images/uncollected/2026-12-10-6057.webp
 ./media/images/pro-ai/2026-11-11-3631.webp
 ./media/images/uncollected/2019-04-26-5700.webp
-./media/images/uncollected/2019-04-12-5823.webp
 ./media/images/uncollected/2022-02-22-3088.webp
 ./media/images/book-47/2014-04-03-4312.webp
 ./media/audio/book-47/2014-04-03-4312-3920372-99427245.mp3
@@ -241,7 +240,6 @@
 ./media/images/book-47/2016-12-15-5832.webp
 ./media/images/book-40/2018-01-17-4957.webp
 ./media/images/uncollected/2023-11-15-3303.webp
-./media/images/book-35/2008-01-14-3820.webp
 ./media/images/uncollected/2016-06-21-4354.webp
 ./media/images/book-39/2016-08-24-4869.webp
 ./media/images/book-40/2018-07-27-5275.webp
@@ -292,7 +290,6 @@
 ./media/images/uncollected/2025-01-28-3474.webp
 ./media/images/uncollected/2025-01-10-2825.webp
 ./media/images/uncollected/2020-10-22-7579.webp
-./media/images/book-37/2015-03-13-8548.webp
 ./media/images/book-49/2022-03-01-1393.webp
 ./media/images/pro-ai/2026-10-29-2850.webp
 ./media/images/book-48/2020-04-14-3730.webp
@@ -312,7 +309,6 @@
 ./media/images/uncollected/2020-03-14-4686.webp
 ./media/images/uncollected/2019-08-27-3051.webp
 ./media/images/book-13/2018-01-15-3817.webp
-./media/images/book-39/2016-08-26-5376.webp
 ./media/images/uncollected/2020-12-19-3207.webp
 ./media/images/book-36/2024-12-23-3596.webp
 ./media/images/book-39/2016-04-19-5991.webp
@@ -322,7 +318,6 @@
 ./media/images/uncollected/2023-11-30-3552.webp
 ./media/images/book-25/2018-09-26-6718.webp
 ./media/images/uncollected/2020-10-20-3922.webp
-./media/images/book-37/2013-10-28-3697.webp
 ./media/images/book-42/2022-05-07-1376.webp
 ./media/images/uncollected/2023-12-28-2251.webp
 ./media/images/uncollected/2018-08-15-5762.webp
@@ -351,7 +346,6 @@
 ./media/images/book-25/2018-02-13-4180.webp
 ./media/images/uncollected/2019-08-07-2881.webp
 ./media/images/uncollected/2019-06-24-5001.webp
-./media/images/book-35/2026-08-27-2879.webp
 ./media/images/uncollected/2019-09-12-4125.webp
 ./media/images/uncollected/2019-09-19-3073.webp
 ./media/images/uncollected/2023-04-17-2019.webp
