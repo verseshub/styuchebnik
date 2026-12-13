@@ -1,6 +1,6 @@
 /* Studio Yuch PWA protocol 4: network-first navigation, scoped cache, exact build handshake. */
 const YUCH_SW_PROTOCOL=4;
-const VERSION="0.2.6";
+const VERSION="0.2.7";
 const PREFIX='yuch:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const DOC=new URL('index.html',self.registration.scope).href;
