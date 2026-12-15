@@ -70,11 +70,12 @@
 /* Title search: same horizontal band as epigraph, no overlap with letter cloud. */
 .home-frame.top,.home-topbar{justify-content:space-between;gap:10px;align-items:center}
 .title-search{margin-left:auto;display:flex;align-items:center;justify-content:flex-end;gap:6px;min-width:0;max-width:70%;color:#e7d6b8;font:inherit;font-size:14px}
-.title-search input{min-width:0;width:clamp(95px,34vw,235px);max-width:100%;padding:7px 8px;border:1px solid #b49771;border-radius:5px;background:#f8f0df;color:#392d25;font:inherit;font-size:16px;outline-offset:2px}
+.title-search input{min-width:0;width:clamp(78px,24vw,150px);max-width:100%;padding:7px 8px;border:1px solid #b49771;border-radius:5px;background:#f8f0df;color:#392d25;font:inherit;font-size:16px;outline-offset:2px}
 .title-search-results{margin:0 auto 9px;max-width:900px;background:#f8f0df;color:#392d25;border:1px solid #b49771;border-radius:7px;padding:8px;max-height:40vh;overflow:auto;text-align:left;position:relative;z-index:5}
 .title-search-results[hidden]{display:none!important}.title-search-result{display:block;width:100%;border:0;border-bottom:1px solid #d8c6a8;background:transparent;color:#392d25;text-align:left;padding:9px 6px;cursor:pointer;font:inherit;font-size:16px}.title-search-result small{display:block;color:#806a52;font-size:12px;margin-top:3px}.title-search-result:last-child{border:0}.title-search-result:focus-visible{outline:2px solid #806a52}.title-search-note{font-size:13px;color:#806a52;padding:5px}
-@media(max-width:350px){.title-search{gap:4px;font-size:12px}.title-search input{width:100px;padding:5px}}
+@media(max-width:350px){.title-search{gap:4px;font-size:12px}.title-search input{width:78px;padding:5px}}
 
+.title-search{margin-left:auto;flex:0 0 auto;max-width:65%}.title-search input{box-sizing:border-box;flex:none}.home-frame.top,.home-topbar{padding-right:0;box-sizing:border-box}
 </style>
 
 
@@ -91,7 +92,7 @@
 
 
 
-<meta name="yuch-version" content="0.2.9">
+<meta name="yuch-version" content="0.2.10">
 <meta name="theme-color" content="#132b30"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="СТЮЧЕБНИК">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="./favicon-16.png"><link rel="shortcut icon" href="./favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
@@ -116,7 +117,7 @@ const allLetters=D.frazariy.map(x=>x.letter), restLetters=allLetters.filter(x=>!
 const glyphColors=['#9e493e','#496b85','#8b6d37','#59734e','#785c8b','#b05e36','#356d69','#9a4f70'];
 const sectionLetterMap=Object.fromEntries([...D.sections.map(s=>s.name),'Избранное'].map((s,i)=>[s,restLetters.slice(i,i+1)]));
 function titleWithGlyph(title){const letter=titleLetters[title];const index=letter?title.toUpperCase().indexOf(letter):-1;if(index<0)return esc(title);const color=glyphColors[allLetters.indexOf(letter)%glyphColors.length];return esc(title.slice(0,index))+`<button type="button" class="title-glyph" style="color:${color}" data-letter="${esc(letter)}" aria-label="Открыть четверостишие на букву ${esc(letter)}">${esc(title[index])}</button>`+esc(title.slice(index+1));}
-let analytics=null;try{analytics=window.YuchAnalytics?.init({app:'styuchebnik',version:'0.2.9',endpoint:'https://yuch-analytics-collect.yurmail.workers.dev/collect'});}catch(e){}
+let analytics=null;try{analytics=window.YuchAnalytics?.init({app:'styuchebnik',version:'0.2.10',endpoint:'https://yuch-analytics-collect.yurmail.workers.dev/collect'});}catch(e){}
 function track(event,item){try{const clean=String(item||'').replace(/[^\p{L}\p{N} ._(),:!?«»'’+–—-]/gu,' ').replace(/\s+/g,' ').trim().slice(0,120);if(clean)analytics?.track(event,clean);}catch(e){}}
 function trackPoem(){if(typeof currentBook==='number'||currentBook==='favorites'){const p=currentList[currentIndex];if(p)track('poem_open',p.title);}}
 function showToast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600);}
@@ -131,7 +132,7 @@ function glyphButton(letter,index,home=false){let pos=home?coverPos[index%coverP
 function searchKey(value){return String(value||'').normalize('NFC').toLocaleLowerCase('ru').replace(/ё/g,'е').trim().replace(/\s+/g,' ');}
 function attachTitleSearch(bar,items,open){
  const label=document.createElement('label');label.className='title-search';label.append(document.createTextNode('Поиск'));
- const input=document.createElement('input');input.type='search';input.placeholder='Название стиха';input.autocomplete='off';input.setAttribute('aria-label','Поиск по названию стихотворения');label.append(input);bar.append(label);
+ const input=document.createElement('input');input.type='search';input.autocomplete='off';input.setAttribute('aria-label','Поиск по названию стихотворения');label.append(input);bar.append(label);
  const results=document.createElement('div');results.className='title-search-results';results.hidden=true;results.setAttribute('aria-live','polite');bar.after(results);let matches=[];
  const choose=item=>{if(item)open(item);};
  function update(){const q=searchKey(input.value);results.replaceChildren();results.hidden=!q;if(!q){matches=[];return;}matches=items.filter(x=>searchKey(x.title).includes(q)).sort((a,b)=>Number(searchKey(b.title)===q)-Number(searchKey(a.title)===q)||Number(searchKey(b.title).startsWith(q))-Number(searchKey(a.title).startsWith(q)));const note=document.createElement('div');note.className='title-search-note';note.textContent=matches.length?'Найдено: '+matches.length:'Ничего не найдено';results.append(note);for(const item of matches){const b=document.createElement('button');b.type='button';b.className='title-search-result';b.textContent=item.title;const sub=document.createElement('small');sub.textContent=item.section+(item.date?' · '+item.date:'');b.append(sub);b.onclick=()=>choose(item);results.append(b);}}
