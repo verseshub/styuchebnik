@@ -19,6 +19,7 @@
 ./media/images/book-21/2018-09-03-5162.webp
 ./media/images/book-21/2019-12-17-5457.webp
 ./media/images/book-21/2020-01-15-6809.webp
+./media/images/book-22/2003-08-17-788.webp
 ./media/images/book-22/2003-09-20-1051.webp
 ./media/images/book-22/2017-01-20-5678.webp
 ./media/images/book-22/2017-10-20-4668.webp
@@ -28,6 +29,7 @@
 ./media/images/book-22/2018-09-24-3192.webp
 ./media/images/book-22/2018-10-10-5357.webp
 ./media/images/book-22/2020-12-25-1711.webp
+./media/images/book-22/2026-12-15-radost-doedaniya.webp
 ./media/images/book-25/2017-12-01-2776.webp
 ./media/images/book-25/2018-02-13-4081.webp
 ./media/images/book-25/2018-02-13-4180.webp
