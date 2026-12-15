@@ -19,6 +19,7 @@
 ./media/images/book-21/2018-09-03-5162.webp
 ./media/images/book-21/2019-12-17-5457.webp
 ./media/images/book-21/2020-01-15-6809.webp
+./media/images/book-22/2003-09-20-1051.webp
 ./media/images/book-22/2017-01-20-5678.webp
 ./media/images/book-22/2017-10-20-4668.webp
 ./media/images/book-22/2017-12-19-3219.webp
@@ -69,12 +70,16 @@
 ./media/images/book-41/2010-01-12-2963.webp
 ./media/images/book-41/2016-12-16-4776.webp
 ./media/images/book-41/2017-01-31-7391.webp
+./media/images/book-42/2006-08-23-988.webp
 ./media/images/book-42/2018-08-17-2857.webp
 ./media/images/book-42/2018-09-27-4083.webp
 ./media/images/book-42/2019-08-06-3522.webp
 ./media/images/book-42/2019-08-14-5908.webp
 ./media/images/book-42/2020-01-23-3078.webp
 ./media/images/book-42/2022-05-07-1376.webp
+./media/images/book-47/2004-06-26-594.webp
+./media/images/book-47/2006-10-31-1224.webp
+./media/images/book-47/2007-03-07-207.webp
 ./media/images/book-47/2014-04-03-4312.webp
 ./media/images/book-47/2016-01-29-7021.webp
 ./media/images/book-47/2016-11-08-4599.webp
@@ -160,6 +165,8 @@
 ./media/images/repair-0212/2003-05-11-938.webp
 ./media/images/repair-0212/2006-04-11-758.webp
 ./media/images/repair-0212/2017-07-14-4221.webp
+./media/images/special/epigraph-0214.webp
+./media/images/special/epilogue-0214.webp
 ./media/images/uncollected/2014-04-03-3834.webp
 ./media/images/uncollected/2014-08-27-3513.webp
 ./media/images/uncollected/2016-01-13-11523.webp
@@ -370,3 +377,4 @@
 ./media/images/uncollected/2026-12-08-6028.webp
 ./media/images/uncollected/2026-12-09-2199.webp
 ./media/images/uncollected/2026-12-10-6057.webp
+./media/images/uncollected/2026-12-14-3712.webp
