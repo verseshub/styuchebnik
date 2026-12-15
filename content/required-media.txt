@@ -133,6 +133,8 @@
 ./media/images/new/2009-11-26-3083.webp
 ./media/images/new/2010-01-07-2593.webp
 ./media/images/new/2017-08-24-9773.webp
+./media/images/new/2026-12-14-4845.webp
+./media/images/new/2026-12-14-black-cube.webp
 ./media/images/pro-ai/2023-02-07-3614.webp
 ./media/images/pro-ai/2025-03-22-4951.webp
 ./media/images/pro-ai/2025-08-14-2640.webp
@@ -154,6 +156,10 @@
 ./media/images/repair-0211/2018-03-05-3078.webp
 ./media/images/repair-0211/2020-01-16-6763.webp
 ./media/images/repair-0211/2022-07-22-3562.webp
+./media/images/repair-0212/2003-05-11-619.webp
+./media/images/repair-0212/2003-05-11-938.webp
+./media/images/repair-0212/2006-04-11-758.webp
+./media/images/repair-0212/2017-07-14-4221.webp
 ./media/images/uncollected/2014-04-03-3834.webp
 ./media/images/uncollected/2014-08-27-3513.webp
 ./media/images/uncollected/2016-01-13-11523.webp
