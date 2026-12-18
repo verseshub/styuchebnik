@@ -1,4 +1,4 @@
-СТЮЧЕБНИК • Юрий Черняк • 0.2.24 • часть 2 из 3
+СТЮЧЕБНИК • Юрий Черняк • 0.2.24 • часть 3 из 3
 412 произведений. Оформление переключается отдельным пакетом версии 0.2.24.
 № 197 исключён из подборки. № 236 обновлена последняя строка.
 Иллюстрации в порядке просмотра
@@ -58,3 +58,31 @@
 235  Записки на посадочных талонах  ./media/images/uncollected/2019-01-31-7239.webp
 236  Потустороннее  ./media/images/uncollected/2023-12-28-2251.webp
 237  Фокусное расстояние  ./media/images/uncollected/2023-03-16-3258.webp
+238  Портрет  ./media/images/uncollected/2019-03-29-4869.webp
+239  Проявка  ./media/images/uncollected/2018-10-05-2669.webp
+240  Космополитическая гастрономия  ./media/images/uncollected/2019-09-12-4125.webp
+241  Дары моря  ./media/images/uncollected/2019-09-19-3073.webp
+242  Гастрономическая верность  ./media/images/book-47/2018-09-24-2924.webp
+243  Летняя заготовка  ./media/images/uncollected/2022-08-19-2571.webp
+244  Кухарка у руля  ./media/images/book-25/2018-02-13-4180.webp
+245  Постный коктейль  ./media/images/uncollected/2023-04-17-2019.webp
+246  Закон сохранения калорий  ./media/images/uncollected/2019-06-24-5001.webp
+247  ЗОЖ  ./media/images/book-41/2016-12-16-4776.webp
+248  Девальвация удовольствия  ./media/images/uncollected/2019-07-23-4953.webp
+249  Расчленёнка  ./media/images/book-13/2018-01-15-3817.webp
+250  Поэт и обед  ./media/images/book-40/2016-08-04-3027.webp
+251  Художник должен быть голодным  ./media/images/book-47/2018-02-01-6533.webp
+252  Вкушайте не спеша, читайте без ножа  ./media/images/book-39/2016-06-24-3372.webp
+253  Гастрономическая память  ./media/images/book-47/2018-08-21-9312.webp
+254  Вектор веры  ./media/images/uncollected/2023-04-16-5655.webp
+255  Симхат Тора  ./media/images/uncollected/2023-10-06-3574.webp
+256  Исход  ./media/images/book-48/2020-04-08-3847.webp
+257  Не дождетесь  ./media/images/uncollected/2023-12-07-2034.webp
+258  Провидение  ./media/images/uncollected/2019-02-25-4041.webp
+259  Да разве могут дети йога  ./media/images/repair-0211/2017-04-17-10135.webp
+260  Учит Будда, учит Кришна, учит Дао  ./media/images/book-41/2010-01-12-2963.webp
+261  Гороскоп  ./media/images/uncollected/2020-11-22-3901.webp
+262  Сам себе оберег  ./media/images/uncollected/2019-07-12-3672.webp
+263  Субботние мысли  ./media/images/uncollected/2023-03-18-3164.webp
+264  Покаяние  ./media/images/book-13/2020-02-20-5913.webp
+265  Семь спасительных грехов  ./media/images/book-47/2018-01-30-5249.webp
