@@ -146,6 +146,15 @@
 ./media/images/new/2017-08-24-9773.webp
 ./media/images/new/2026-12-14-4845.webp
 ./media/images/new/2026-12-14-black-cube.webp
+./media/images/new27/change.jpg
+./media/images/new27/doctor.jpg
+./media/images/new27/effects.jpg
+./media/images/new27/formulas.jpg
+./media/images/new27/goat.jpg
+./media/images/new27/growth.jpg
+./media/images/new27/jewels.jpg
+./media/images/new27/mirror.jpg
+./media/images/new27/umbrella.jpg
 ./media/images/pro-ai/2023-02-07-3614.webp
 ./media/images/pro-ai/2025-03-22-4951.webp
 ./media/images/pro-ai/2025-08-14-2640.webp
