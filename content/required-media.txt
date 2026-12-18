@@ -193,7 +193,6 @@
 ./media/images/uncollected/2018-11-02-2751.webp
 ./media/images/uncollected/2018-11-19-3760.webp
 ./media/images/uncollected/2019-01-25-6295.webp
-./media/images/uncollected/2019-01-30-3223.webp
 ./media/images/uncollected/2019-01-31-7239.webp
 ./media/images/uncollected/2019-02-25-3714.webp
 ./media/images/uncollected/2019-02-25-4041.webp
