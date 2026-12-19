@@ -1,3 +1,9 @@
+./media/audio/originals/265.mp3
+./media/audio/originals/278.mp3
+./media/audio/originals/1313.mp3
+./media/audio/originals/1306.mp3
+./media/audio/originals/283.mp3
+./media/audio/originals/293.mp3
 ./media/images/book-13/2014-02-11-8999.webp
 ./media/images/book-13/2014-02-22-191.webp
 ./media/images/book-13/2016-08-31-7153.webp
