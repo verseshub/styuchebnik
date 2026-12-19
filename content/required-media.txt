@@ -41,7 +41,6 @@
 ./media/images/book-39/2018-02-06-6285.webp
 ./media/images/book-39/2018-07-19-4138.webp
 ./media/images/book-39/2018-10-04-4064.webp
-./media/images/book-39/2018-11-01-4327.webp
 ./media/images/book-39/2018-11-20-5185.webp
 ./media/images/book-39/2018-12-06-6508.webp
 ./media/images/book-39/2019-05-31-2537.webp
@@ -404,7 +403,7 @@
 ./media/images/uncollected/2026-12-09-2199.webp
 ./media/images/uncollected/2026-12-10-6057.webp
 ./media/images/uncollected/2026-12-14-3712.webp
-./media/images/revision037/2016-06-24-3372.jpg
+./media/images/revision040/2016-06-24-3372.jpg
 ./media/images/revision037/2022-09-11-4429.jpg
 ./media/images/revision037/2020-07-07-8251.jpg
 ./media/images/revision037/2018-08-30-6540.jpg
