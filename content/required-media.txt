@@ -206,7 +206,7 @@
 ./media/images/repair-0212/2006-04-11-758.webp
 ./media/images/repair-0212/2017-07-14-4221.webp
 ./media/images/special/epigraph-0214.webp
-./media/images/special/epilogue-0214.webp
+./media/images/musicbox/winter-epilogue.jpg
 ./media/images/uncollected/2014-04-03-3834.webp
 ./media/images/uncollected/2014-08-27-3513.webp
 ./media/images/revision034/2016-01-13-11523.jpg
@@ -411,3 +411,5 @@
 ./media/images/revision037/2022-03-28-6204.jpg
 ./media/images/revision037/attestat-1187.jpg
 ./media/images/revision037/local-effects-2026.jpg
+./media/audio/pro-ai/2025-08-14-2640-8281776-267d4b22.mp3
+./media/audio/book-47/2014-04-03-4312-3920372-99427245.mp3
