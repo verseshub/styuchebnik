@@ -92,7 +92,7 @@
 
 
 
-<meta name="yuch-version" content="0.2.50-ny">
+<meta name="yuch-version" content="0.2.54-ny">
 <meta name="theme-color" content="#132b30"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="СТЮЧЕБНИК">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="./favicon-16.png"><link rel="shortcut icon" href="./favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
@@ -203,12 +203,6 @@ function winterMenu(){
 .chance{cursor:pointer;display:flex;align-items:center;gap:7px;color:#ffe5b6;background:none;border:0;font:16px Georgia,serif;padding:9px 3px}
 #resume{display:block;margin:9px auto 0;color:#fff2cf;background:linear-gradient(95deg,#652831,#893940 48%,#60272e);border:1px solid #bb8b56;box-shadow:inset 0 0 0 3px #702e34,inset 0 0 0 4px #bd9059,0 4px 7px #180c0866;cursor:pointer;width:min(100%,405px);padding:11px 15px;font:17px Georgia,serif}
 .home-frame.bottom{justify-content:space-between;gap:4px;white-space:nowrap}
-.home-frame.bottom #resume{margin:0;width:max-content;padding:10px 13px;font-size:16px;border-radius:5px}
-@media(max-width:460px){
-.home-frame.bottom:has(#resume) button,.home-frame.bottom #resume{font:clamp(12px,3.65vw,16px) Georgia,serif;padding-inline:2vw}
-.home-frame.bottom:has(#resume) .chance{padding-inline:0;gap:3px}
-.home-frame.bottom:has(#resume) .chance svg{width:4vw}}
-@media(max-width:374px){.home-frame.bottom:has(#resume) .chance svg{display:none}}
 .mb-deck .mb-cover:disabled{cursor:default;opacity:1;color:inherit}
 .title-search input{width:min(43vw,230px);font-size:16px}
 .title-search-result .excerpt{display:block;font:15px/1.4 Georgia,serif;margin:4px 0;overflow-wrap:anywhere}
@@ -353,7 +347,111 @@ html{scroll-behavior:auto}
 .mb-page .side47{display:flex;align-items:center;gap:10px;color:#56371e;padding:8px 3px;border-bottom:1px solid #ad8559;font:normal clamp(18px,5vw,23px) Georgia,serif;margin:0}.side47 em{color:#90632c;font-size:1.2em}.mb-page .side47 time{margin-left:auto}
 .mb-page .mb-track span{overflow-wrap:anywhere}
 .peek47{width:min(92vw,520px);padding:14px;background:#251b14;border:1px solid #bf975f;color:#ffe1a0;border-radius:9px;text-align:center}.peek47::backdrop{background:#100b08db}.peek47 button{color:inherit;font:18px Georgia,serif;border:0;background:none;padding:10px;cursor:pointer}.peek47 .zoom47{width:min(100%,65vh);margin:auto}.peek47 .switch47{display:flex;justify-content:space-between}
-span.mb-speed{position:relative;display:grid;place-items:center;flex-shrink:0;font:600 15px/1.2 Arial,sans-serif}span.mb-speed:focus-within{outline:2px solid gold}span.mb-speed select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}.mb-inline span.mb-speed{height:32px!important;bottom:2px}</style></head><body><main class="wrap"><div id="app"></div></main><div class="modal" id="letterModal" role="dialog" aria-modal="true"><div class="modal-card"><h3 id="letterTitle"></h3><div class="poem-text" id="letterVerse"></div><button class="btn primary" id="letterClose" style="display:block;margin:22px auto 0">Вернуться</button></div></div><div class="toast" id="toast"></div>
+span.mb-speed{position:relative;display:grid;place-items:center;flex-shrink:0;font:600 15px/1.2 Arial,sans-serif}span.mb-speed:focus-within{outline:2px solid gold}span.mb-speed select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}.mb-inline span.mb-speed{height:32px!important;bottom:2px}</style><style>
+.home-frame.top,.home-frame.bottom{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);column-gap:8px;min-height:44px}
+.home-frame .frame-btn{min-height:36px;font:15px/1.15 Georgia,serif;padding:7px 13px;touch-action:manipulation}
+.home-frame.top .frame-btn{justify-self:start}
+.home-frame.bottom .frame-btn{justify-self:end;grid-column:3}
+.home-frame.top #resume{width:max-content;max-width:100%;white-space:nowrap;padding:11px 16px;margin:0;grid-column:2;font:clamp(13px,3.8vw,17px)/1.2 Georgia,serif;border-radius:5px}
+.home-frame.top .title-search{width:min(100%,230px);max-width:100%;grid-column:3;justify-self:end;margin:0}
+.home-frame.top .title-search input{width:100%;height:36px;line-height:normal;font:16px Georgia,serif;min-width:0}
+.home-frame.top .title-search input::placeholder{color:#785f44;opacity:1}
+.home-frame.top:not(:has(#resume)) .title-search{grid-column:2 / 4}
+.home-frame.bottom .contact-open52,.home-frame.bottom .chance{display:flex;justify-content:center;align-items:center;gap:6px;padding:0 2px;min-height:44px;color:#ffe5b6;font:clamp(14px,3.72vw,17px)/1.2 Georgia,serif;cursor:pointer;background:none;border:0;touch-action:manipulation}
+.home-frame.bottom .contact-open52{justify-self:start}
+.home-frame.bottom .chance{grid-column:2}
+.home-frame.bottom svg{width:1.23em;height:1.23em;flex:none}
+.home-frame.bottom button:active,.home-frame.top button:active{opacity:.78}
+.home-frame :focus-visible{outline:2px solid #ffd391;outline-offset:2px}
+@media(max-width:600px){
+ .home-frame .frame-btn{font-size:14px;padding-inline:9px}
+ .home-frame.top:focus-within:has(input:focus) #resume{display:none}
+ .home-frame.top .title-search:focus-within{width:100%;grid-column:2 / 4}
+ .home-frame.top:not(:has(#resume)) .title-search{width:100%}
+ .home-frame.top:focus-within:has(input:focus){grid-template-columns:auto 1fr auto}
+ .home-frame.top #resume{padding-inline:11px}
+}
+@media(max-width:434px){
+ .home-frame.bottom{display:flex;gap:3px;justify-content:space-between}
+ .home-frame.bottom .contact-open52,.home-frame.bottom .chance{gap:4px;padding-inline:0}
+}
+@media(max-width:365px){
+ .home-frame.top,.home-frame.bottom{column-gap:4px}
+ .home-frame .frame-btn{font-size:13px;padding-inline:7px}
+ .home-frame.top #resume{padding-inline:9px}
+ .home-frame.bottom .contact-open52,.home-frame.bottom .chance{font-size:13px}
+ .home-frame.bottom .chance svg{display:none}
+}
+@media(max-width:328px){.home-frame.bottom .contact-open52 svg{display:none}}
+.contact52{width:min(92vw,380px);color:#392d25;max-height:90vh;max-height:90dvh;overscroll-behavior:contain}
+.contact52 [hidden]{display:none!important}
+.contact52>div{padding:27px 20px 21px}
+.contact52 h3{font:normal 24px/1.2 Georgia,serif;margin:0 16px 6px;outline:none}
+.contact52 .signature52{display:flex;gap:12px;align-items:center;color:#855b31;font:italic 17px/1.25 Georgia,serif;margin:0 10px 18px}
+.contact52 .signature52::before,.contact52 .signature52::after{content:'';background:linear-gradient(90deg,transparent,#b28a51);height:1px;flex:1}
+.contact52 .signature52::after{transform:rotate(180deg)}
+.contact52 button{appearance:none;border:0;color:inherit;cursor:pointer;background:none;touch-action:manipulation}
+.contact52 .close52,.contact52 .back52{position:absolute;right:3px;top:3px;display:grid;place-items:center;width:44px;height:44px;border-radius:50%}
+.contact52 svg{width:22px;height:22px;flex:none}
+.contact52 .way52{width:100%;display:flex;min-height:65px;text-align:left;align-items:center;gap:12px;padding:11px 13px;margin-top:10px;border:1px solid #c9af85;background:#fffaf0;color:inherit;border-radius:7px;font:18px/1.25 Georgia,serif;text-decoration:none}
+.contact52 .way52 svg{color:#215248}
+.contact52 .way52 .next52{margin-left:auto;color:#9f6934;width:16px;height:16px}
+.contact52 .way52 span{min-width:0}
+.contact52 .way52 small{display:block;color:#715637;font:13px/1.4 system-ui,sans-serif;overflow-wrap:anywhere;margin:3px 0 0}
+.contact52 hr{height:1px;border:0;background:#cfba98;margin:17px 0}
+.contact52 .follow52{background:#24483f;border-color:#18352f;color:#fff5db}
+.contact52 .follow52 :is(svg,small,.next52){color:#f4d8a7}
+.contact52 .back52{width:auto;left:6px;right:auto;border-radius:5px;font:14px Georgia,serif;color:#684e36}
+.contact52 .compose52 h3{margin:11px 0 12px}
+.contact52 .compose52 label{margin:11px 0;font:16px/1.3 Georgia,serif}
+.contact52 .compose52 small{color:#775e44;font:12px/1.6 system-ui;float:right}
+.contact52 .compose52 input,.contact52 .compose52 textarea{display:block;appearance:none;border-radius:5px;border:1px solid #b79c76;padding:9px;width:100%;min-height:43px;background:#fffcf4;color:#33251c;font:16px/1.35 system-ui,sans-serif;margin-top:4px}
+.contact52 .compose52 textarea{resize:vertical;min-height:92px;max-height:35vh}
+.contact52 .compose52 .trap52{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;pointer-events:none}
+.contact52 .compose52 .send52{display:block;width:100%;min-height:46px;border-radius:6px;background:#24483f;color:#fff4da;font:18px Georgia,serif;margin-top:15px}
+.contact52 .compose52 .send52:disabled{opacity:.73;cursor:wait}
+.contact52 .notice52:not(:empty){font:14px/1.4 system-ui,sans-serif;color:#87352c;text-align:left}
+.contact52 .thanks52 p{font:18px/1.4 Georgia,serif}
+.contact52 .seal52{display:grid;place-items:center;color:#fbefce;background:#24483f;border-radius:50%;width:42px;height:42px;font:23px Georgia,serif;margin:18px auto 0}
+.contact52 :is(a,button,input,textarea):focus-visible{outline:2px solid #986030;outline-offset:2px}
+@media(hover:hover){.contact52 :is(.way52,button):hover{filter:brightness(.94)}.home-frame.bottom button:not(.frame-btn):hover{color:#fff8de}}
+@media(max-width:365px){.contact52>div{padding:24px 13px 15px}.contact52 .way52{padding-inline:9px;gap:8px;font-size:17px}.contact52 h3{font-size:22px}.contact52 .way52 small{font-size:12px}.contact52 .way52 svg{width:19px}}
+@media(max-height:570px){.contact52 .compose52 h3{margin:5px 0 8px}.contact52 .compose52 label{margin:8px 0}.contact52 .compose52 textarea{height:95px}}
+</style>
+<style>.contact52 .read53 h3{margin:14px 0 6px}
+.contact52 .write53{display:block;border-radius:6px;width:100%;font:18px Georgia,serif;min-height:46px;background:#24483f;color:#fff4da;margin-bottom:18px}
+.contact52 .status53{font:17px/1.5 Georgia,serif;color:#755737;margin:22px 8px 12px}
+.contact52 .status53:empty{display:none}
+.contact52 .sub53{color:#34594c;font:15px/1.3 Georgia,serif;min-height:44px;text-decoration:underline;text-underline-offset:4px;margin:3px}
+.contact52 .entry53{border-top:1px solid #cbb28a;margin:17px 0;padding-top:14px;text-align:left;overflow-wrap:anywhere}
+.contact52 .entry53 p{white-space:pre-wrap;margin:9px 0;font:18px/1.45 Georgia,serif}
+.contact52 .name53{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font:17px Georgia,serif;color:#70421e}
+.contact52 time{white-space:nowrap;font:12px system-ui;color:#765634}
+.contact52 .answer53{margin:13px 0 10px 11px;border-left:2px solid #bc9454;padding:4px 0 4px 14px;font:14px Georgia,serif;color:#24483f}
+.contact52 .answer53 p{margin:6px 0 1px;font-size:17px}
+.contact52 .tip53{text-align:left;font:13px/1.45 system-ui,sans-serif;margin:6px 0 13px;color:#65482c}
+.contact52 .private53{padding:12px;background:#e6ebdb;border-radius:6px;margin:15px 0 12px;color:#22473b}
+.contact52 .private53 label{margin:0}
+.contact52 .private53 .tip53{margin-bottom:0;color:#375445}
+.contact52 .compose52 h3{margin-top:16px}
+.contact52 .notice52{scroll-margin-block:20px}
+.contact52 section{padding:0}
+@media(max-width:355px){.contact52 .private53 small{font:11px/1.65 system-ui}.contact52 .private53 label{font-size:15px}.contact52 .private53{padding:10px}}
+</style><style>#app .studio{user-select:none;-webkit-user-select:none;touch-action:manipulation;-webkit-touch-callout:none;min-height:42px;display:table;margin-inline:auto;padding:3px 14px 8px;position:relative;z-index:2}
+.home-frame .contact-open52{position:relative}
+.contact-open52 .badge54{position:absolute;right:-6px;top:-4px;min-width:19px;height:19px;border-radius:15px;display:grid;place-content:center;background:#b82c28;color:#fff;border:1px solid #ffeece;font:600 11px/1 system-ui,sans-serif;padding:1px 4px;box-shadow:0 2px 4px #0005}
+.contact52 .manage54{background:#e4ebdc;border-color:#94aa8d;color:#21463d}
+.panel54{padding:0;width:min(96vw,765px);height:94dvh;max-width:100vw;max-height:100dvh;border:0;border-radius:10px;overflow:hidden;color:#392f28;background:#f7f1e6;box-shadow:0 12px 45px #0007}
+.panel54[open]{display:flex;flex-direction:column}
+.panel54::backdrop{background:#140c08bd}
+.panel54 [hidden]{display:none!important}
+.panel54 .bar54{background:#21463d;display:flex;align-items:center;border-bottom:1px solid #ffffff29;padding-top:env(safe-area-inset-top,0)}
+.panel54 button{border:0;cursor:pointer;min-height:44px;font:16px Georgia,serif;color:#fff2d4;background:#21463d;padding:9px 15px;touch-action:manipulation}
+.panel54 iframe{display:block;flex:auto;height:0;min-height:0;width:100%;border:0}
+.panel54 .fallback54{margin:auto;padding:25px;text-align:center;font:18px/1.5 Georgia,serif}
+.panel54 .fallback54 button{display:block;border-radius:6px;margin:14px auto}
+@media(max-width:650px){.panel54{width:100vw;height:100dvh;border-radius:0}}
+</style></head><body><main class="wrap"><div id="app"></div></main><div class="modal" id="letterModal" role="dialog" aria-modal="true"><div class="modal-card"><h3 id="letterTitle"></h3><div class="poem-text" id="letterVerse"></div><button class="btn primary" id="letterClose" style="display:block;margin:22px auto 0">Вернуться</button></div></div><div class="toast" id="toast"></div>
 <script src="./content/library.js"></script><script src="./content/yuch-analytics.js"></script><script>
 (()=>{
 'use strict';
@@ -370,7 +468,7 @@ const allLetters=D.frazariy.map(x=>x.letter), restLetters=allLetters.filter(x=>!
 const glyphColors=['#9e493e','#496b85','#8b6d37','#59734e','#785c8b','#b05e36','#356d69','#9a4f70'];
 const sectionLetterMap=Object.fromEntries([...D.sections.map(s=>s.name),'Избранное'].map((s,i)=>[s,restLetters.slice(i,i+1)]));
 function titleWithGlyph(title){const letter=titleLetters[title];const index=letter?title.toUpperCase().indexOf(letter):-1;if(index<0)return esc(title);const color=glyphColors[allLetters.indexOf(letter)%glyphColors.length];return esc(title.slice(0,index))+`<button type="button" class="title-glyph" style="color:${color}" data-letter="${esc(letter)}" aria-label="Открыть четверостишие на букву ${esc(letter)}">${esc(title[index])}</button>`+esc(title.slice(index+1));}
-let analytics=null;try{analytics=window.YuchAnalytics?.init({app:'styuchebnik',version:'0.2.50-ny',endpoint:'https://yuch-analytics-collect.yurmail.workers.dev/collect'});}catch(e){}
+let analytics=null;try{analytics=window.YuchAnalytics?.init({app:'styuchebnik',version:'0.2.54-ny',endpoint:'https://yuch-analytics-collect.yurmail.workers.dev/collect'});}catch(e){}
 function track(event,item){try{const clean=String(item||'').replace(/[^\p{L}\p{N} ._(),:!?«»'’+–—-]/gu,' ').replace(/\s+/g,' ').trim().slice(0,120);if(clean)analytics?.track(event,clean);}catch(e){}}
 function trackPoem(){if(typeof currentBook==='number'||currentBook==='favorites'){const p=currentList[currentIndex];if(p)track('poem_open',p.title);}}
 function showToast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600);}
@@ -424,7 +522,7 @@ function downloadReviews(){
   favorites=readFavIds();
   const list=getFavorites();
   if(!list.length)return showToast('Избранное пусто');
-  const rows=['Стючебник · Избранное · Ревизия · 0.2.50',new Date().toLocaleString('ru-RU'),'Всего '+list.length,''];
+  const rows=['Стючебник · Избранное · Ревизия · 0.2.54',new Date().toLocaleString('ru-RU'),'Всего '+list.length,''];
   list.forEach((p,i)=>{
    const r=readReview(p.archiveId);
    rows.push((i+1)+'. '+p.section+' · № '+p.sectionNo+' · '+p.title+' · '+p.publicationId,
@@ -502,8 +600,8 @@ function glyphButton(letter,index,home=false){let pos=home?coverPos[index%coverP
 
 function searchKey(value){return String(value||'').normalize('NFC').toLocaleLowerCase('ru').replace(/ё/g,'е').trim().replace(/\s+/g,' ');}
 function attachTitleSearch(bar,items,open){
- const label=document.createElement('label');label.className='title-search';label.append(document.createTextNode('Поиск'));
- const input=document.createElement('input');input.type='search';input.autocomplete='off';input.setAttribute('aria-label','Поиск по названию и тексту');label.append(input);bar.append(label);
+ const label=document.createElement('label');label.className='title-search';
+ const input=document.createElement('input');input.type='search';input.placeholder='Поиск';input.autocomplete='off';input.setAttribute('aria-label','Поиск по названию и тексту');label.append(input);bar.append(label);
  const results=document.createElement('div');results.className='title-search-results';results.hidden=true;results.setAttribute('aria-live','polite');bar.after(results);let matches=[];
  const choose=item=>{if(item)open(item);};
  function update(){const q=searchKey(input.value);results.replaceChildren();results.hidden=!q;if(!q){matches=[];return;}matches=items.map(x=>({...x,excerpt:findText(x,q)})).filter(x=>searchKey(x.title).includes(q)||x.excerpt).sort((a,b)=>Number(searchKey(b.title)===q)-Number(searchKey(a.title)===q)||Number(searchKey(b.title).startsWith(q))-Number(searchKey(a.title).startsWith(q)));const note=document.createElement('div');note.className='title-search-note';note.textContent=matches.length?'Найдено: '+matches.length:'Ничего не найдено';results.append(note);for(const item of matches){const b=document.createElement('button');b.type='button';b.className='title-search-result';b.textContent=item.title;if(item.excerpt)b.insertAdjacentHTML('beforeend','<span class="excerpt">'+item.excerpt+'</span>');const sub=document.createElement('small');sub.textContent=item.section+(item.date?' · '+item.date:'');b.append(sub);b.onclick=()=>choose(item);results.append(b);}}
@@ -671,14 +769,304 @@ function randomPick(){
  if(bag.at(-1)===mark?.id)bag.unshift(bag.pop())}
  const id=bag.pop();save('bag',bag);jump(id)
 }
+const authorChannel='https://t.me/yuchverses'
+const penIcons={plane:"<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M2.15 10.55 20.56 3c1.55-.61 2.01.41 1.78 1.72l-3.05 15c-.24 1.29-1.1 1.54-2.15.84l-5.47-4.07-2.72 2.54c-.35.32-.68.53-1 .53l.4-5.76 10.27-9c.58-.53.09-.68-.48-.32L6.19 12.19l-4.01-1.02c-.99-.28-1.08-.26-.03-.62Z\"/></svg>",letter:"<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"1.8\" y=\"4.6\" width=\"20.4\" height=\"14.8\" rx=\"2.2\"/><path d=\"m2.7 6 8.1 6.35q1.2.95 2.4 0L21.3 6m-18.6 12 6.4-6.2m12.2 6.2-6.4-6.2\"/></svg>",
+ follow:'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h11a2 2 0 0 1 2 2v4m0 9H6a2 2 0 0 0-2 2V6a2 2 0 0 1 2-2m-2 17a1.5 1.5 0 0 0 1.5 1.5H17V19M8 4v6l2-1.5 2 1.5V4M17 10v7m-3.5-3.5h7"/></svg>'}
+const bookAuthor54=(()=>{
+ const service='https://styuchebnik-book.yurmail.workers.dev',storage='styuchebnik.author54'
+ let auth=null,number=0,opened=null,poll=null,ticker=null
+ function valid(v){return /^[a-f0-9]{64}$/.test(v?.token)&&Number.isFinite(v?.expires)&&v.expires>Date.now()}
+ function recall(){
+  try{const v=JSON.parse(localStorage.getItem(storage));if(valid(v))return v}catch{}
+  return null
+ }
+ auth=recall()
+ function render(){
+  const btn=document.querySelector('.home-frame .contact-open52')
+  if(btn){
+   btn.querySelector('.badge54')?.remove()
+   btn.removeAttribute('aria-label')
+   if(number>0&&valid(auth)){
+    const badge=document.createElement('b')
+    badge.className='badge54';badge.textContent=number>99?'99+':String(number)
+    btn.append(badge);btn.setAttribute('aria-label','Связь с автором. Отзывов на рассмотрении — '+number)
+   }
+  }
+  const menu=document.querySelector('.contact52[open] .menu52')
+  if(menu)decorate(menu)
+ }
+ function clear(){
+  auth=null;number=0;poll?.abort();poll=null
+  try{localStorage.removeItem(storage)}catch{}
+  clearInterval(ticker);ticker=null;render()
+ }
+ function schedule(){
+  if(ticker)clearInterval(ticker)
+  ticker=valid(auth)?setInterval(count,60000):null
+ }
+ async function count(){
+  if(!auth)return
+  if(!valid(auth)){clear();return}
+  if(document.hidden||!document.querySelector('.contact-open52')||poll||navigator.onLine===false)return
+  const original=auth,ctrl=poll=new AbortController(),timer=setTimeout(()=>ctrl.abort(),9000)
+  try{
+   const res=await fetch(service+'/badge',{method:'POST',headers:{Authorization:'Session '+auth.token},credentials:'omit',redirect:'error',cache:'no-store',referrerPolicy:'no-referrer',signal:ctrl.signal})
+   if(original!==auth)return
+   if(res.status===401){clear();return}
+   if(!res.ok)return
+   const data=await res.json()
+   if(original===auth&&data.ok&&Number.isSafeInteger(data.total)){number=data.total;render()}
+  }catch{}finally{clearTimeout(timer);if(poll===ctrl)poll=null}
+ }
+ function decorate(menu){
+  let item=menu.querySelector('.manage54')
+  if(!valid(auth)){item?.remove();return}
+  if(!item){
+   item=document.createElement('button')
+   item.type='button';item.className='way52 manage54'
+   item.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v17H5zM9 8h6M9 12l2 2 4-4"/></svg><span>Управление отзывами<small></small></span>'
+   item.onclick=()=>{menu.closest('dialog').close();open()}
+   menu.insertBefore(item,menu.querySelector('hr'))
+  }
+  item.querySelector('small').textContent=number?'На рассмотрении · '+number:'Панель автора'
+ }
+ function open(){
+  if(opened?.open)return
+  const d=document.createElement('dialog');opened=d;d.className='panel54';d.setAttribute('aria-label','Режим автора')
+  d.innerHTML='<div class="bar54"><button type="button" class="return54">← К Стючебнику</button></div><div class="fallback54" role="status">Открываем панель…</div><iframe title="Управление отзывами" referrerpolicy="no-referrer" hidden></iframe>'
+  const frame=d.querySelector('iframe'),fallback=d.querySelector('.fallback54')
+  function fallbackView(){
+   if(!d.open)return
+   fallback.textContent=navigator.onLine===false?'Для входа нужен интернет.':'Панель недоступна. Проверьте подключение и версию сервиса книги отзывов.'
+   const btn=document.createElement('button');btn.textContent='Повторить';btn.onclick=()=>{d.close();open()};fallback.append(btn)
+  }
+  let timeout
+  function receive(event){
+   if(event.origin!==service||event.source!==frame.contentWindow||!d.open||event.data?.source!=='book-author54')return
+   const m=event.data
+   if(m.kind==='ready'){
+    clearTimeout(timeout)
+    frame.hidden=false;fallback.hidden=true
+    frame.contentWindow.postMessage({source:'book-app54',token:valid(auth)?auth.token:''},service)
+   }else if(m.kind==='signed'&&valid(m)){
+    clear()
+    auth={token:m.token,expires:m.expires}
+    if(m.remember)try{localStorage.setItem(storage,JSON.stringify(auth))}catch{showToast('Режим автора доступен до закрытия приложения')}
+    schedule();render()
+   }else if(m.kind==='count'&&valid(auth)&&Number.isSafeInteger(m.total)){
+    number=m.total;render()
+   }else if(m.kind==='logout'){clear()}
+  }
+  window.addEventListener('message',receive)
+  d.querySelector('.return54').onclick=()=>d.close()
+  d.onclose=()=>{
+   clearTimeout(timeout);window.removeEventListener('message',receive);d.remove()
+   if(opened===d){opened=null;count()}
+  }
+  document.body.append(d);d.showModal()
+  if(navigator.onLine===false)fallbackView()
+  else{timeout=setTimeout(fallbackView,12000);frame.src=service+'/panel'}
+ }
+ function home(){
+  const mark=document.querySelector('#app .studio')
+  if(!mark)return
+  let taps=0,prev=0
+  mark.addEventListener('click',()=>{
+   const now=Date.now()
+   taps=now-prev>1500?1:taps+1;prev=now
+   if(taps===5){taps=0;open()}
+  })
+  render();count()
+ }
+ window.addEventListener('storage',e=>{
+  if(e.key!==storage&&e.key!==null)return
+  auth=recall();number=0;opened?.close();render();schedule();count()
+ })
+ document.addEventListener('visibilitychange',count)
+ window.addEventListener('online',count);window.addEventListener('focus',count)
+ schedule()
+ return {home,decorate,count}
+})()
+
+const guestbookUrl='https://styuchebnik-book.yurmail.workers.dev/reviews'
+const guestDraft={signature:'',email:'',message:'',ticket:'',status:'idle',notice:''}
+function openContacts(){
+ if($('.contact52[open]'))return
+ const arrow='<svg class="next52" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>'
+ const d=dialog('contact52',`<div>
+ <button type="button" data-close aria-label="Закрыть" class="close52" autofocus><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+ <section class="menu52">
+  <h3>Связь с автором</h3><div class="signature52">Юрий Черняк</div>
+  <a class="way52" href="${authorChannel}?direct" target="_blank" rel="noopener noreferrer">
+    ${penIcons.plane}<span>Написать в Telegram<small>Личные сообщения канала</small></span>${arrow}</a>
+  <button type="button" class="way52" data-book53>
+   <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14M5 9q2-1 4 0M5 12q2-1 4 0M15 9q2-1 4 0"/></svg><span>Книга отзывов<small>Почитать и оставить отзыв</small></span>${arrow}</button>
+  <hr>
+  <a class="way52 follow52" href="${authorChannel}" target="_blank" rel="noopener noreferrer">
+    ${penIcons.follow}<span>Подписаться на канал<small>@yuchverses в Telegram</small></span>${arrow}</a>
+ </section>
+ <section class="read53" hidden>
+  <button type="button" class="back52" data-menu53>← Назад</button>
+  <h3 tabindex="-1">Книга отзывов</h3>
+  <div class="signature52">Стючебник</div>
+  <button type="button" class="write53" data-compose>Оставить отзыв</button>
+  <div class="notes53"></div>
+  <p role="status" class="status53"></p>
+  <button type="button" class="sub53" data-more53 hidden>Показать ещё</button>
+  <button type="button" class="sub53" data-refresh53>Обновить</button>
+ </section>
+ <section class="compose52" hidden>
+  <button type="button" class="back52" data-back53>← К книге</button>
+  <h3 tabindex="-1">Ваш отзыв</h3>
+  <form method="dialog" autocomplete="off">
+   <label>Впечатления <small class="count52"></small><textarea required name="message" maxlength="2000" rows="4" placeholder="Какие строки вам запомнились?"></textarea></label>
+   <label>Подпись <small>по желанию</small><input name="signature" type="text" maxlength="60" placeholder="Имя или псевдоним"></label>
+   <p class="tip53">После одобрения автора отзыв и подпись увидят все читатели. Не пишите здесь личные данные.</p>
+   <label class="trap52" aria-hidden="true">Оставьте пустым<input type="text" autocomplete="off" tabindex="-1" name="website"></label>
+   <div class="private53"><label>Почта для ответа <small>по желанию</small><input type="email" name="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" aria-describedby="hint53"></label>
+   <p class="tip53" id="hint53">Адрес увидит только автор. Укажите его, если хотите получить личный ответ.</p></div>
+   <div role="status" class="notice52"></div>
+   <button type="submit" class="send52">Отправить отзыв</button>
+  </form>
+  <div class="thanks52" hidden>
+   <div class="seal52" aria-hidden="true">✓</div>
+   <p role="status">Спасибо! Отзыв передан автору. Он появится в книге после одобрения.</p>
+   <button class="send52" type="button" data-done53>Вернуться к книге</button>
+  </div>
+ </section></div>`)
+ const q=s=>d.querySelector(s),form=q('form'),draft=guestDraft
+ const fields={signature:form.elements.signature,email:form.elements.email,message:form.elements.message}
+ bookAuthor54.decorate(q('.menu52'));bookAuthor54.count()
+ const sheets={menu:q('.menu52'),book:q('.read53'),write:q('.compose52')}
+ const feed=q('.notes53'),paging=q('[data-more53]'),refresh=q('[data-refresh53]'),status=q('.status53')
+ let cursor=0,loading=null
+ function node(tag,text,cls=''){
+  const el=document.createElement(tag);el.className=cls;el.textContent=text;return el
+ }
+ function note(row){
+  const part=node('article','','entry53'),head=node('div','','name53')
+  head.append(node('strong',row.signature||'Без подписи'),node('time',new Date(row.created).toLocaleDateString('ru-RU',{day:'numeric',month:'short',year:'numeric'})))
+  const msg=node('p',row.message);msg.dir='auto'
+  part.append(head,msg)
+  if(row.reply){
+   const answer=node('div','','answer53'),text=node('p',row.reply)
+   text.dir='auto';answer.append(node('strong','Юрий Черняк · ответ автора'),text);part.append(answer)
+  }
+  return part
+ }
+ const options={cache:'no-store',redirect:'error',credentials:'omit',referrerPolicy:'no-referrer'}
+ async function load(more=false){
+  if(loading)return
+  if(!more){feed.replaceChildren();cursor=0;paging.hidden=true}
+  const ctrl=loading=new AbortController(),timer=setTimeout(()=>ctrl.abort(),15000)
+  paging.disabled=refresh.disabled=true;refresh.hidden=true;status.textContent='Загружаем отзывы…'
+  try{
+   if(navigator.onLine===false)throw Error()
+   const r=await fetch(guestbookUrl+(more?'?before='+cursor:''),{...options,signal:ctrl.signal})
+   if(!r.ok)throw Error()
+   const data=await r.json()
+   if(!data.ok||!Array.isArray(data.items)||ctrl!==loading)throw Error()
+   for(const item of data.items){feed.append(note(item));cursor=item.id}
+   status.textContent=feed.children.length?'':'В книге пока нет опубликованных отзывов. Вы можете оставить первый.'
+   paging.hidden=!data.more;refresh.textContent='Обновить'
+  }catch{
+   if(ctrl!==loading)return
+   status.textContent=navigator.onLine===false?'Для чтения отзывов нужен интернет.':'Пока не удалось открыть отзывы. Попробуйте ещё раз.'
+   refresh.textContent='Повторить'
+  }finally{
+   clearTimeout(timer)
+   if(loading===ctrl){loading=null;paging.disabled=refresh.disabled=refresh.hidden=false}
+  }
+ }
+ function draw(){
+  const busy=draft.status==='sending',done=draft.status==='sent'
+  form.hidden=done;q('.thanks52').hidden=!done
+  for(const key in fields)fields[key].disabled=busy
+  q('.count52').textContent=fields.message.value.length+' / 2000'
+  q('.notice52').textContent=draft.notice
+  q('form .send52').textContent=busy?'Отправляем…':'Отправить отзыв'
+  q('form .send52').disabled=busy
+  form.setAttribute('aria-busy',String(busy))
+ }
+ function show(which){
+  if(loading){loading.abort();loading=null}
+  for(const key in sheets)sheets[key].hidden=key!==which
+  const heading=sheets[which].querySelector('h3')
+  d.setAttribute('aria-label',heading.textContent)
+  if(which==='book')load()
+  if(which==='write'){
+   if(draft.status==='sent')form.reset()
+   for(const key in fields)fields[key].value=draft[key]
+   draw()
+  }
+  if(which!=='menu')heading.focus()
+  d.scrollTop=0
+ }
+ function clearSuccess(){if(draft.status==='sent'){draft.status='idle';form.reset()}}
+ q('[data-book53]').onclick=()=>show('book')
+ q('[data-menu53]').onclick=()=>{show('menu');q('[data-book53]').focus()}
+ q('[data-compose]').onclick=()=>show('write')
+ q('[data-back53]').onclick=q('[data-done53]').onclick=()=>{clearSuccess();show('book')}
+ refresh.onclick=()=>load()
+ paging.onclick=()=>load(true)
+ d.addEventListener('close',()=>{if(loading)loading.abort();clearSuccess()})
+ d.addEventListener('result53',()=>{
+  show('write')
+  if(draft.status==='sent')q('[data-done53]').focus()
+  else q('.notice52').scrollIntoView({block:'nearest'})
+ })
+ function capture(){
+  for(const key in fields){
+   if(draft[key]!==fields[key].value)draft.ticket=''
+   draft[key]=fields[key].value
+  }
+  draft.notice='';draft.status='idle'
+ }
+ form.oninput=()=>{if(draft.status!=='sending'){capture();draw()}}
+ form.onsubmit=async e=>{
+  e.preventDefault()
+  if(draft.status==='sending'||draft.status==='sent')return
+  capture()
+  function warn(msg){draft.notice=msg;draw();q('.notice52').scrollIntoView({block:'nearest'})}
+  if(!draft.message.trim()){fields.message.focus();return warn('Напишите пару слов об увиденном или прочитанном.')}
+  if([draft.signature,draft.message].some(s=>/[^\s@]+@[^\s@]+\.[^\s@]+/u.test(s)))return warn('Уберите адрес из отзыва или подписи. Для него есть отдельное поле «Почта для ответа».')
+  if(navigator.onLine===false)return warn('Нет сети. Текст остался в форме. Подключитесь к интернету и отправьте отзыв ещё раз.')
+  if(!draft.ticket)draft.ticket=Array.from(crypto.getRandomValues(new Uint8Array(16)),v=>v.toString(16).padStart(2,'0')).join('')
+  const body=JSON.stringify({ticket:draft.ticket,signature:draft.signature.trim(),email:draft.email.trim(),message:draft.message.trim(),website:form.elements.website.value})
+  draft.status='sending';draw()
+  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),18000)
+  try{
+   const r=await fetch(guestbookUrl,{...options,method:'POST',headers:{'Content-Type':'application/json'},body,signal:ctrl.signal})
+   const ack=await r.json()
+   if(r.ok&&ack.ok===true&&ack.ticket===draft.ticket){
+    Object.assign(draft,{signature:'',email:'',message:'',ticket:'',status:'sent',notice:''})
+    form.reset();bookAuthor54.count()
+   }else{
+    draft.status='retry'
+    draft.notice=({429:'Слишком много отправок. Попробуйте позже.',400:'Проверьте текст и адрес для ответа. Можно оставить поле почты пустым.',503:'Книга временно недоступна. Попробуйте позже.'})[r.status]||'Отправка не подтверждена. Повторите попытку.'
+   }
+  }catch{
+   draft.status='retry';draft.notice='Не удалось подтвердить отправку. Текст остался в форме. Проверьте связь и повторите попытку.'
+  }finally{
+   clearTimeout(timer)
+   const active=$('.contact52[open]')
+   if(active)active.dispatchEvent(new Event('result53'))
+   else if(draft.status==='sent'){showToast('Отзыв передан автору. Спасибо!');clearSuccess()}
+   else showToast('Проверьте отправку в книге отзывов')
+  }
+ }
+ show(draft.status==='sending'||draft.status==='sent'?'write':'menu')
+}
 function homeExtras(){
  origin=null;searchPos=null
  const row=$('.home-frame.bottom')
- row.insertAdjacentHTML('afterbegin','<button class="chance"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 22 18 6M7 18C5 8 13 3 22 2L19 10 14 12 17 12Q13 18 7 18Z"/></svg>Открыть наугад</button>')
+ row.insertAdjacentHTML('afterbegin',`<button type="button" class="contact-open52" aria-haspopup="dialog">${penIcons.letter}<span>Связь с автором</span></button><button type="button" class="chance"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 22 18 6M7 18C5 8 13 3 22 2L19 10 14 12 17 12Q13 18 7 18Z"/></svg><span>Открыть наугад</span></button>`)
+ $('.contact-open52').onclick=openContacts
+ bookAuthor54.home()
  $('.chance').onclick=randomPick
  if(mark&&poem(mark.id)){
- $('.chance').insertAdjacentHTML('afterend','<button id="resume">Продолжить чтение</button>')
- $('#resume').onclick=()=>jump(mark.id,true)
+  $('.home-frame.top').insertAdjacentHTML('beforeend','<button id="resume" type="button">Продолжить чтение</button>')
+  $('#resume').onclick=()=>jump(mark.id,true)
  }
  window.scrollTo(0,0)
 }
@@ -1119,7 +1507,7 @@ route();
 
 <script id="yuch-pwa-loader">
 (()=>{
- const VERSION="0.2.50-ny", REQUIRED=["./index.html","./content/library.js","./README.txt","./content/no-image-poems.txt","./content/required-media.txt","./content/yuch-analytics.js","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./media/README.txt"], MEDIA=["./media/audio/originals/265.mp3","./media/audio/originals/278.mp3","./media/audio/originals/1313.mp3","./media/audio/originals/1306.mp3","./media/audio/originals/283.mp3","./media/audio/originals/293.mp3","./media/images/book-13/2014-02-11-8999.webp","./media/images/book-13/2014-02-22-191.webp","./media/images/book-13/2016-08-31-7153.webp","./media/images/book-13/2017-05-19-3741.webp","./media/images/book-13/2018-01-15-3817.webp","./media/images/book-13/2018-02-01-6697.webp","./media/images/book-13/2018-07-27-4920.webp","./media/images/book-13/2018-08-28-3433.webp","./media/images/book-13/2018-09-13-4961.webp","./media/images/book-13/2018-09-17-2538.webp","./media/images/book-13/2020-02-20-5913.webp","./media/images/book-13/2023-10-23-2258.webp","./media/images/book-13/2024-09-11-3170.webp","./media/images/book-21/2018-09-03-5162.webp","./media/images/book-21/2019-12-17-5457.webp","./media/images/book-21/2020-01-15-6809.webp","./media/images/book-22/2003-08-17-788.webp","./media/images/book-22/2003-09-20-1051.webp","./media/images/book-22/2017-01-20-5678.webp","./media/images/book-22/2017-10-20-4668.webp","./media/images/book-22/2017-12-19-3219.webp","./media/images/book-22/2018-08-03-3359.webp","./media/images/book-22/2018-09-24-3192.webp","./media/images/book-22/2018-10-10-5357.webp","./media/images/book-22/2020-12-25-1711.webp","./media/images/book-22/2026-12-15-radost-doedaniya.webp","./media/images/book-25/2018-02-13-4081.webp","./media/images/book-25/2018-02-13-4180.webp","./media/images/book-25/2018-08-07-5176.webp","./media/images/book-25/2019-10-01-5489.webp","./media/images/book-36/2019-12-24-3387.webp","./media/images/revision032/2023-12-29-5707.jpg","./media/images/book-36/2024-12-23-3596.webp","./media/images/book-39/2016-04-19-5991.webp","./media/images/book-39/2016-08-24-4869.webp","./media/images/book-39/2016-11-17-5328.webp","./media/images/book-39/2016-11-18-4907.webp","./media/images/book-39/2017-06-06-10647.webp","./media/images/book-39/2017-12-20-4847.webp","./media/images/book-39/2017-12-22-6632.webp","./media/images/book-39/2018-02-06-6285.webp","./media/images/book-39/2018-07-19-4138.webp","./media/images/book-39/2018-10-04-4064.webp","./media/images/book-39/2018-11-20-5185.webp","./media/images/book-39/2018-12-06-6508.webp","./media/images/book-39/2019-05-31-2537.webp","./media/images/book-40/2014-05-21-9885.webp","./media/images/book-40/2016-08-04-3027.webp","./media/images/book-40/2017-10-12-11887.webp","./media/images/book-40/2017-12-28-6304.webp","./media/images/book-40/2018-01-17-4957.webp","./media/images/book-40/2018-01-23-4758.webp","./media/images/book-40/2018-01-23-8415.webp","./media/images/book-40/2018-01-25-8398.webp","./media/images/book-40/2018-07-27-5275.webp","./media/images/book-40/2018-10-10-5266.webp","./media/images/book-40/2020-01-15-3127.webp","./media/images/book-41/2010-01-12-2963.webp","./media/images/book-41/2016-12-16-4776.webp","./media/images/book-41/2017-01-31-7391.webp","./media/images/book-41/2017-08-31-3132.webp","./media/images/book-42/2006-08-23-988.webp","./media/images/book-42/2015-12-14-4956.webp","./media/images/book-42/2018-08-17-2857.webp","./media/images/book-42/2018-09-27-4083.webp","./media/images/book-42/2019-04-09-3498.webp","./media/images/book-42/2019-08-06-3522.webp","./media/images/book-42/2019-08-14-5908.webp","./media/images/book-42/2020-01-23-3078.webp","./media/images/book-42/2022-05-07-1376.webp","./media/images/book-47/2004-06-26-594.webp","./media/images/book-47/2006-10-31-1224.webp","./media/images/book-47/2007-03-07-207.webp","./media/images/book-47/2014-04-03-4312.webp","./media/images/book-47/2016-01-29-7021.webp","./media/images/book-47/2016-11-08-4599.webp","./media/images/book-47/2016-12-15-5832.webp","./media/images/book-47/2017-05-08-5918.webp","./media/images/book-47/2017-05-21-5682.webp","./media/images/book-47/2017-08-24-4859.webp","./media/images/book-47/2018-01-19-4387.webp","./media/images/book-47/2018-01-30-5249.webp","./media/images/book-47/2018-02-01-6533.webp","./media/images/book-47/2018-02-02-7558.webp","./media/images/book-47/2018-02-06-6580.webp","./media/images/book-47/2018-07-20-3569.webp","./media/images/book-47/2018-07-20-4984.webp","./media/images/book-47/2018-08-21-9312.webp","./media/images/book-47/2018-08-31-5168.webp","./media/images/book-47/2018-09-19-5873.webp","./media/images/book-47/2018-09-24-2924.webp","./media/images/book-47/2018-09-25-6620.webp","./media/images/book-47/2018-12-06-3469.webp","./media/images/book-47/2019-12-17-6054.webp","./media/images/revision032/2020-01-29-4207.jpg","./media/images/book-48/2020-04-02-11033.webp","./media/images/book-48/2020-04-07-9035.webp","./media/images/book-48/2020-04-08-3847.webp","./media/images/book-48/2020-04-14-3730.webp","./media/images/book-49/2022-02-27-2707.webp","./media/images/book-49/2022-02-28-5690.webp","./media/images/book-49/2022-03-01-1393.webp","./media/images/book-49/2022-03-01-7392.webp","./media/images/book-49/2022-03-04-6079.webp","./media/images/book-49/2022-03-10-7017.webp","./media/images/book-49/2022-03-18-4935.webp","./media/images/book-49/2022-03-23-1812.webp","./media/images/book-49/2022-03-30-2109.webp","./media/images/book-49/2022-04-02-2495.webp","./media/images/book-49/2022-04-03-7696.webp","./media/images/book-49/2022-04-05-1888.webp","./media/images/book-49/2022-04-07-1350.webp","./media/images/book-49/2022-04-10-3655.webp","./media/images/book-49/2022-04-14-2394.webp","./media/images/book-49/2022-04-24-2818.webp","./media/images/book-49/2022-04-30-6105.webp","./media/images/book-49/2022-05-21-2285.webp","./media/images/book-49/2022-07-21-2687.webp","./media/images/book-49/2022-07-22-2702.webp","./media/images/edition030/2003-04-25-1151.jpg","./media/images/edition030/2003-05-11-942.jpg","./media/images/edition030/2003-07-18-478.jpg","./media/images/edition030/2003-10-25-551.jpg","./media/images/edition030/2003-10-25-557.jpg","./media/images/edition030/2005-04-19-1286.jpg","./media/images/edition030/2005-04-30-529.jpg","./media/images/edition030/2005-05-10-1326.jpg","./media/images/edition030/2005-06-03-1670.jpg","./media/images/edition030/2006-02-07-1104.jpg","./media/images/edition030/2006-03-27-671.jpg","./media/images/edition030/2006-03-28-1534.jpg","./media/images/edition030/2006-04-03-902.jpg","./media/images/edition030/2006-04-19-908.jpg","./media/images/edition030/2006-05-27-1328-1.jpg","./media/images/edition030/2006-05-27-1328-3.jpg","./media/images/edition030/2006-05-27-1328-4.jpg","./media/images/edition030/2006-08-21-2675.jpg","./media/images/edition030/2006-10-30-1960.jpg","./media/images/edition030/2007-02-19-953.jpg","./media/images/edition030/2007-04-13-1849.jpg","./media/images/edition030/2007-04-26-905.jpg","./media/images/edition030/2018-03-05-3078.jpg","./media/images/edition030/attestat-1190.jpg","./media/images/edition030/attestat-1191.jpg","./media/images/edition031/2016-08-17-6722.jpg","./media/images/edition031/2017-12-01-2776.jpg","./media/images/edition031/2018-01-11-6492.jpg","./media/images/edition031/2018-01-23-4985.jpg","./media/images/edition031/2018-09-26-3571.jpg","./media/images/edition031/2018-09-26-6718.jpg","./media/images/revision033/2018-09-27-6438.jpg","./media/images/edition031/2019-03-25-4496.jpg","./media/images/revision035/2019-06-04-4728.webp","./media/images/edition031/2019-07-26-3354.jpg","./media/images/edition031/2020-02-20-6054.jpg","./media/images/edition031/2020-04-05-4803.jpg","./media/images/edition031/2020-05-02-6900.jpg","./media/images/edition031/2020-05-02-6920.jpg","./media/images/edition031/2020-05-27-4727.jpg","./media/images/edition031/2020-06-05-8342.jpg","./media/images/edition031/2020-07-17-5528.jpg","./media/images/edition031/2020-07-28-2005.jpg","./media/images/edition031/2020-08-04-2261.jpg","./media/images/revision032/2023-04-23-2011.jpg","./media/images/edition031/2024-06-18-4047.jpg","./media/images/new/2006-05-26-1139.webp","./media/images/new/2007-11-24-2551.webp","./media/images/new/2007-12-22-1486.webp","./media/images/new/2008-11-04-1347.webp","./media/images/revision032/2009-11-26-3083.jpg","./media/images/new/2010-01-07-2593.webp","./media/images/new/2017-08-24-9773.webp","./media/images/new/2026-12-14-4845.webp","./media/images/new/2026-12-14-black-cube.webp","./media/images/new27/doctor.jpg","./media/images/new27/formulas.jpg","./media/images/new27/goat.jpg","./media/images/new27/growth.jpg","./media/images/new27/jewels.jpg","./media/images/new27/mirror.jpg","./media/images/new27/umbrella.jpg","./media/images/pro-ai/2023-02-07-3614.webp","./media/images/revision032/2025-03-22-4951.jpg","./media/images/revision032/2025-08-14-2640.jpg","./media/images/pro-ai/2026-03-14-3635.webp","./media/images/revision033/2026-03-31-3799.jpg","./media/images/revision035/2026-05-10-1986.webp","./media/images/revision032/2026-08-20-3798.jpg","./media/images/pro-ai/2026-08-22-6801.webp","./media/images/pro-ai/2026-09-30-2340.webp","./media/images/pro-ai/2026-10-08-1665.webp","./media/images/revision032/2026-10-27-4183.jpg","./media/images/pro-ai/2026-10-29-2850.webp","./media/images/revision034/2026-11-11-3631.jpg","./media/images/pro-ai/2026-11-23-2425.webp","./media/images/revision033/2026-11-30-3712.jpg","./media/images/pro-ai/2026-12-01-7811.webp","./media/images/repair-0211/2016-06-24-3447.webp","./media/images/repair-0211/2017-04-17-10135.webp","./media/images/repair-0211/2017-04-21-4244.webp","./media/images/repair-0211/2017-05-25-3095.webp","./media/images/repair-0211/2018-01-23-6457.webp","./media/images/repair-0211/2020-01-16-6763.webp","./media/images/repair-0212/2003-05-11-619.webp","./media/images/repair-0212/2003-05-11-938.webp","./media/images/repair-0212/2006-04-11-758.webp","./media/images/repair-0212/2017-07-14-4221.webp","./media/images/special/epigraph-0214.webp","./media/images/musicbox/winter-epilogue.jpg","./media/images/uncollected/2014-04-03-3834.webp","./media/images/uncollected/2014-08-27-3513.webp","./media/images/revision034/2016-01-13-11523.jpg","./media/images/uncollected/2016-06-21-4354.webp","./media/images/uncollected/2016-08-18-6270.webp","./media/images/uncollected/2017-08-25-6278.webp","./media/images/uncollected/2018-08-15-5762.webp","./media/images/uncollected/2018-10-05-2669.webp","./media/images/uncollected/2018-10-12-5178.webp","./media/images/revision033/2018-10-25-4263.jpg","./media/images/uncollected/2018-10-25-4590.webp","./media/images/uncollected/2018-10-26-2562.webp","./media/images/uncollected/2018-11-01-4532.webp","./media/images/uncollected/2018-11-02-2751.webp","./media/images/uncollected/2018-11-19-3760.webp","./media/images/uncollected/2019-01-25-6295.webp","./media/images/uncollected/2019-01-31-7239.webp","./media/images/uncollected/2019-02-25-3714.webp","./media/images/uncollected/2019-02-25-4041.webp","./media/images/uncollected/2019-03-27-6835.webp","./media/images/uncollected/2019-03-29-4869.webp","./media/images/uncollected/2019-03-29-4972.webp","./media/images/uncollected/2019-04-01-3085.webp","./media/images/uncollected/2019-04-01-3176.webp","./media/images/uncollected/2019-04-09-3998.webp","./media/images/uncollected/2019-04-15-6161.webp","./media/images/uncollected/2019-04-24-4124.webp","./media/images/uncollected/2019-04-26-5570.webp","./media/images/uncollected/2019-04-26-5700.webp","./media/images/uncollected/2019-06-24-5001.webp","./media/images/uncollected/2019-07-12-3672.webp","./media/images/uncollected/2019-07-17-5986.webp","./media/images/uncollected/2019-07-22-2631.webp","./media/images/uncollected/2019-07-23-2688.webp","./media/images/uncollected/2019-07-23-4953.webp","./media/images/uncollected/2019-07-24-5176.webp","./media/images/uncollected/2019-08-09-4028.webp","./media/images/uncollected/2019-08-16-3214.webp","./media/images/uncollected/2019-08-27-3051.webp","./media/images/uncollected/2019-09-04-1066.webp","./media/images/uncollected/2019-09-12-2574.webp","./media/images/uncollected/2019-09-12-4125.webp","./media/images/uncollected/2019-09-19-3073.webp","./media/images/uncollected/2019-09-24-2624.webp","./media/images/uncollected/2019-09-30-5469.webp","./media/images/uncollected/2019-10-01-6492.webp","./media/images/uncollected/2019-10-09-4203.webp","./media/images/uncollected/2020-01-23-5694.webp","./media/images/uncollected/2020-01-23-5784.webp","./media/images/uncollected/2020-01-30-4202.webp","./media/images/uncollected/2020-02-28-3302.webp","./media/images/uncollected/2020-03-13-4060.webp","./media/images/uncollected/2020-03-14-4686.webp","./media/images/uncollected/2020-04-02-6173.webp","./media/images/uncollected/2020-04-08-91.webp","./media/images/uncollected/2020-04-16-2010.webp","./media/images/uncollected/2020-04-20-4914.webp","./media/images/uncollected/2020-05-15-2913.webp","./media/images/revision035/2020-05-18-2861.webp","./media/images/uncollected/2020-06-24-6573.webp","./media/images/uncollected/2020-07-01-4847.webp","./media/images/uncollected/2020-07-02-4252.webp","./media/images/uncollected/2020-07-02-4850.webp","./media/images/uncollected/2020-07-04-7972.webp","./media/images/uncollected/2020-07-05-2521.webp","./media/images/uncollected/2020-07-07-8232.webp","./media/images/uncollected/2020-07-16-1610.webp","./media/images/uncollected/2020-07-16-3680.webp","./media/images/uncollected/2020-07-17-5173.webp","./media/images/revision032/2020-07-19-1447.jpg","./media/images/uncollected/2020-07-23-5155.webp","./media/images/uncollected/2020-07-29-6119.webp","./media/images/uncollected/2020-08-04-3020.webp","./media/images/uncollected/2020-10-10-3259.webp","./media/images/uncollected/2020-10-20-3922.webp","./media/images/uncollected/2020-10-22-7579.webp","./media/images/uncollected/2020-11-05-3866.webp","./media/images/uncollected/2020-11-16-5068.webp","./media/images/uncollected/2020-11-22-3901.webp","./media/images/uncollected/2020-12-19-3207.webp","./media/images/uncollected/2021-11-19-3427.webp","./media/images/uncollected/2022-01-11-3883.webp","./media/images/uncollected/2022-02-04-2564.webp","./media/images/uncollected/2022-02-22-3088.webp","./media/images/uncollected/2022-04-22-2037.webp","./media/images/uncollected/2022-06-10-932.webp","./media/images/uncollected/2022-08-19-2571.webp","./media/images/uncollected/2022-08-25-4321.webp","./media/images/uncollected/2022-12-13-3195.webp","./media/images/uncollected/2023-02-14-3222.webp","./media/images/uncollected/2023-02-21-3027.webp","./media/images/uncollected/2023-03-08-3848.webp","./media/images/uncollected/2023-03-16-3258.webp","./media/images/uncollected/2023-03-18-3164.webp","./media/images/uncollected/2023-04-16-5655.webp","./media/images/uncollected/2023-04-17-2019.webp","./media/images/uncollected/2023-04-24-1975.webp","./media/images/uncollected/2023-04-27-1935.webp","./media/images/uncollected/2023-04-28-2575.webp","./media/images/uncollected/2023-06-06-2158.webp","./media/images/uncollected/2023-06-07-1980.webp","./media/images/uncollected/2023-06-20-1699.webp","./media/images/uncollected/2023-08-02-2839.webp","./media/images/uncollected/2023-09-06-2542.webp","./media/images/uncollected/2023-09-21-1712.webp","./media/images/uncollected/2023-10-06-3574.webp","./media/images/uncollected/2023-11-06-3874.webp","./media/images/uncollected/2023-11-14-2772.webp","./media/images/uncollected/2023-11-15-3303.webp","./media/images/uncollected/2023-11-23-2970.webp","./media/images/uncollected/2023-11-27-3363.webp","./media/images/uncollected/2023-11-30-3552.webp","./media/images/uncollected/2023-12-04-2775.webp","./media/images/uncollected/2023-12-07-2034.webp","./media/images/uncollected/2023-12-08-2706.webp","./media/images/uncollected/2023-12-09-2394.webp","./media/images/uncollected/2023-12-26-4676.webp","./media/images/uncollected/2023-12-28-2251.webp","./media/images/uncollected/2024-02-21-2944.webp","./media/images/uncollected/2024-02-29-2290.webp","./media/images/uncollected/2024-03-03-4987.webp","./media/images/uncollected/2024-05-14-2366.webp","./media/images/uncollected/2024-05-30-5089.webp","./media/images/uncollected/2024-06-14-1471.webp","./media/images/uncollected/2024-06-28-1881.webp","./media/images/uncollected/2024-07-04-1957.webp","./media/images/uncollected/2024-07-24-4208.webp","./media/images/uncollected/2024-08-06-1493.webp","./media/images/uncollected/2024-08-14-1611.webp","./media/images/uncollected/2024-11-30-3640.webp","./media/images/uncollected/2024-12-29-2115.webp","./media/images/uncollected/2025-01-10-2825.webp","./media/images/uncollected/2025-01-10-2873.webp","./media/images/uncollected/2025-01-10-7084.webp","./media/images/revision033/2025-01-24-3906.jpg","./media/images/revision034/2025-01-28-3474.jpg","./media/images/revision032/2025-01-28-6375.jpg","./media/images/uncollected/2025-01-31-3136.webp","./media/images/revision033/2025-02-06-2931.jpg","./media/images/revision032/2025-02-11-2123.jpg","./media/images/revision032/2025-02-14-3162.jpg","./media/images/revision032/2025-03-17-1299.jpg","./media/images/revision032/2025-03-23-3393.jpg","./media/images/revision032/2025-03-28-1967.jpg","./media/images/uncollected/2025-03-31-5131.webp","./media/images/revision032/2025-04-07-6218.jpg","./media/images/revision032/2025-04-18-7503.jpg","./media/images/revision032/2025-05-17-2329.jpg","./media/images/revision032/2025-05-19-1813.jpg","./media/images/revision032/2025-05-24-2858.jpg","./media/images/revision032/2025-05-31-7183.jpg","./media/images/uncollected/2025-06-03-3656.webp","./media/images/revision032/2025-06-11-5671.jpg","./media/images/revision032/2025-06-21-4687.jpg","./media/images/revision032/2025-06-22-2843.jpg","./media/images/uncollected/2025-06-29-2196.webp","./media/images/revision032/2025-06-29-4810.jpg","./media/images/revision033/2025-07-01-6752.jpg","./media/images/revision032/2025-07-08-4582.jpg","./media/images/revision033/2025-07-18-2248.jpg","./media/images/revision032/2025-07-27-3696.jpg","./media/images/revision034/2025-08-01-4184.jpg","./media/images/revision032/2025-08-01-7069.jpg","./media/images/revision033/2025-08-04-2543.jpg","./media/images/revision032/2025-08-05-3274.jpg","./media/images/revision032/2025-08-08-1794.jpg","./media/images/revision032/2025-08-12-7372.jpg","./media/images/uncollected/2025-08-13-4991.webp","./media/images/revision032/2025-08-28-7246.jpg","./media/images/revision032/2025-09-02-3797.jpg","./media/images/revision034/2025-10-10-2634.jpg","./media/images/revision033/2025-10-24-6040.jpg","./media/images/uncollected/2025-11-11-6138.webp","./media/images/uncollected/2025-11-11-6400.webp","./media/images/revision032/2025-12-11-3527.jpg","./media/images/revision033/2025-12-17-2292.jpg","./media/images/revision032/2025-12-19-2444.jpg","./media/images/uncollected/2026-03-05-2724.webp","./media/images/uncollected/2026-05-04-4404.webp","./media/images/uncollected/2026-08-08-2545.webp","./media/images/uncollected/2026-10-02-2517.webp","./media/images/uncollected/2026-10-09-5922.webp","./media/images/uncollected/2026-10-16-540.webp","./media/images/uncollected/2026-10-19-1794.webp","./media/images/uncollected/2026-10-21-3421.webp","./media/images/uncollected/2026-10-30-2967.webp","./media/images/revision033/2026-11-10-4772.jpg","./media/images/uncollected/2026-11-12-8524.webp","./media/images/revision032/2026-11-15-3246.jpg","./media/images/uncollected/2026-11-16-3841.webp","./media/images/uncollected/2026-11-21-2326.webp","./media/images/uncollected/2026-12-04-3030.webp","./media/images/revision034/2026-12-08-6028.jpg","./media/images/uncollected/2026-12-09-2199.webp","./media/images/uncollected/2026-12-10-6057.webp","./media/images/uncollected/2026-12-14-3712.webp","./media/images/revision040/2016-06-24-3372.jpg","./media/images/revision037/2022-09-11-4429.jpg","./media/images/revision037/2020-07-07-8251.jpg","./media/images/revision037/2018-08-30-6540.jpg","./media/images/revision037/2008-04-25-944.jpg","./media/images/revision037/2022-03-28-6204.jpg","./media/images/revision037/attestat-1187.jpg","./media/images/revision037/local-effects-2026.jpg","./media/audio/pro-ai/2025-08-14-2640-8281776-267d4b22.mp3","./media/audio/book-47/2014-04-03-4312-3920372-99427245.mp3","./media/audio/dec19/clash.mp3","./media/audio/dec19/tomorrow.mp3","./media/audio/dec19/2026-03-14-3635.mp3","./media/audio/dec19/2020-12-25-1711.mp3","./media/audio/dec19/2018-08-21-9312.mp3","./media/audio/dec19/2023-11-30-3552.mp3","./media/audio/dec19/2026-10-09-5922.mp3","./media/audio/dec19/2025-12-11-3527.mp3","./media/audio/dec19/2024-07-04-1957.mp3","./media/audio/dec19/2024-08-14-1611.mp3","./media/audio/dec19/2016-01-29-7021.mp3","./media/audio/dec19/2025-08-01-4184.mp3","./media/audio/dec19/2023-11-14-2772.mp3","./media/audio/dec19/2025-01-31-3136.mp3","./media/audio/dec19/2025-07-01-6752.mp3","./media/audio/dec19/2006-05-26-1139.mp3","./media/audio/dec19/2026-03-31-3799.mp3","./media/audio/dec19/2018-08-03-3359.mp3","./media/audio/dec19/2025-10-24-6040.mp3","./media/images/music46/2025-02-25-2176.jpg","./media/audio/dec19/kassandrion.mp3","./media/images/music46/2024-09-10-1423.jpg","./media/audio/dec19/16.mp3","./media/images/music46/2013-07-16-4302.jpg","./media/audio/dec19/2013-07-16-4302.mp3","./media/images/music46/2025-06-03-6925.jpg","./media/audio/dec19/2025-06-03-6925.mp3","./media/images/music46/2023-12-01-3316.jpg","./media/audio/dec19/2023-12-01-3316.mp3","./media/images/music46/2025-10-03-5463.jpg","./media/audio/dec19/2025-10-03-5463.mp3","./media/images/music46/2026-09-25-6004.jpg","./media/audio/dec19/2026-09-25-6004.mp3","./media/images/music46/2025-02-20-4154.jpg","./media/audio/dec19/2025-02-20-4154.mp3","./media/images/music46/2003-05-13-1208.jpg","./media/audio/dec19/2003-05-13-1208.mp3","./media/images/music46/2025-08-05-1791.jpg","./media/images/music46/2018-04-13-3954.jpg","./media/images/music46/2020-01-16-6977.jpg","./media/audio/dec19/2020-01-16-6977.mp3","./media/images/music46/2019-05-17-4067.jpg","./media/audio/dec19/2019-05-17-4067.mp3","./media/images/music46/2018-08-09-3537.jpg","./media/images/music46/2018-08-17-5258.jpg","./media/images/music46/2025-02-23-3879.jpg","./media/audio/dec19/2025-02-23-3879.mp3","./media/audio/originals/279.mp3","./media/audio/originals/1319.mp3","./media/audio/dec20/prosnis-i-zhuy.mp3","./media/images/dec20/prosnis-i-zhuy.jpg"];
+ const VERSION="0.2.54-ny", REQUIRED=["./index.html","./content/library.js","./README.txt","./content/no-image-poems.txt","./content/required-media.txt","./content/yuch-analytics.js","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./media/README.txt"], MEDIA=["./media/audio/originals/265.mp3","./media/audio/originals/278.mp3","./media/audio/originals/1313.mp3","./media/audio/originals/1306.mp3","./media/audio/originals/283.mp3","./media/audio/originals/293.mp3","./media/images/book-13/2014-02-11-8999.webp","./media/images/book-13/2014-02-22-191.webp","./media/images/book-13/2016-08-31-7153.webp","./media/images/book-13/2017-05-19-3741.webp","./media/images/book-13/2018-01-15-3817.webp","./media/images/book-13/2018-02-01-6697.webp","./media/images/book-13/2018-07-27-4920.webp","./media/images/book-13/2018-08-28-3433.webp","./media/images/book-13/2018-09-13-4961.webp","./media/images/book-13/2018-09-17-2538.webp","./media/images/book-13/2020-02-20-5913.webp","./media/images/book-13/2023-10-23-2258.webp","./media/images/book-13/2024-09-11-3170.webp","./media/images/book-21/2018-09-03-5162.webp","./media/images/book-21/2019-12-17-5457.webp","./media/images/book-21/2020-01-15-6809.webp","./media/images/book-22/2003-08-17-788.webp","./media/images/book-22/2003-09-20-1051.webp","./media/images/book-22/2017-01-20-5678.webp","./media/images/book-22/2017-10-20-4668.webp","./media/images/book-22/2017-12-19-3219.webp","./media/images/book-22/2018-08-03-3359.webp","./media/images/book-22/2018-09-24-3192.webp","./media/images/book-22/2018-10-10-5357.webp","./media/images/book-22/2020-12-25-1711.webp","./media/images/book-22/2026-12-15-radost-doedaniya.webp","./media/images/book-25/2018-02-13-4081.webp","./media/images/book-25/2018-02-13-4180.webp","./media/images/book-25/2018-08-07-5176.webp","./media/images/book-25/2019-10-01-5489.webp","./media/images/book-36/2019-12-24-3387.webp","./media/images/revision032/2023-12-29-5707.jpg","./media/images/book-36/2024-12-23-3596.webp","./media/images/book-39/2016-04-19-5991.webp","./media/images/book-39/2016-08-24-4869.webp","./media/images/book-39/2016-11-17-5328.webp","./media/images/book-39/2016-11-18-4907.webp","./media/images/book-39/2017-06-06-10647.webp","./media/images/book-39/2017-12-20-4847.webp","./media/images/book-39/2017-12-22-6632.webp","./media/images/book-39/2018-02-06-6285.webp","./media/images/book-39/2018-07-19-4138.webp","./media/images/book-39/2018-10-04-4064.webp","./media/images/book-39/2018-11-20-5185.webp","./media/images/book-39/2018-12-06-6508.webp","./media/images/book-39/2019-05-31-2537.webp","./media/images/book-40/2014-05-21-9885.webp","./media/images/book-40/2016-08-04-3027.webp","./media/images/book-40/2017-10-12-11887.webp","./media/images/book-40/2017-12-28-6304.webp","./media/images/book-40/2018-01-17-4957.webp","./media/images/book-40/2018-01-23-4758.webp","./media/images/book-40/2018-01-23-8415.webp","./media/images/book-40/2018-01-25-8398.webp","./media/images/book-40/2018-07-27-5275.webp","./media/images/book-40/2018-10-10-5266.webp","./media/images/book-40/2020-01-15-3127.webp","./media/images/book-41/2010-01-12-2963.webp","./media/images/book-41/2016-12-16-4776.webp","./media/images/book-41/2017-01-31-7391.webp","./media/images/book-41/2017-08-31-3132.webp","./media/images/book-42/2006-08-23-988.webp","./media/images/book-42/2015-12-14-4956.webp","./media/images/book-42/2018-08-17-2857.webp","./media/images/book-42/2018-09-27-4083.webp","./media/images/book-42/2019-04-09-3498.webp","./media/images/book-42/2019-08-06-3522.webp","./media/images/book-42/2019-08-14-5908.webp","./media/images/book-42/2020-01-23-3078.webp","./media/images/book-42/2022-05-07-1376.webp","./media/images/book-47/2004-06-26-594.webp","./media/images/book-47/2006-10-31-1224.webp","./media/images/book-47/2007-03-07-207.webp","./media/images/book-47/2014-04-03-4312.webp","./media/images/book-47/2016-01-29-7021.webp","./media/images/book-47/2016-11-08-4599.webp","./media/images/book-47/2016-12-15-5832.webp","./media/images/book-47/2017-05-08-5918.webp","./media/images/book-47/2017-05-21-5682.webp","./media/images/book-47/2017-08-24-4859.webp","./media/images/book-47/2018-01-19-4387.webp","./media/images/book-47/2018-01-30-5249.webp","./media/images/book-47/2018-02-01-6533.webp","./media/images/book-47/2018-02-02-7558.webp","./media/images/book-47/2018-02-06-6580.webp","./media/images/book-47/2018-07-20-3569.webp","./media/images/book-47/2018-07-20-4984.webp","./media/images/book-47/2018-08-21-9312.webp","./media/images/book-47/2018-08-31-5168.webp","./media/images/book-47/2018-09-19-5873.webp","./media/images/book-47/2018-09-24-2924.webp","./media/images/book-47/2018-09-25-6620.webp","./media/images/book-47/2018-12-06-3469.webp","./media/images/book-47/2019-12-17-6054.webp","./media/images/revision032/2020-01-29-4207.jpg","./media/images/book-48/2020-04-02-11033.webp","./media/images/book-48/2020-04-07-9035.webp","./media/images/book-48/2020-04-08-3847.webp","./media/images/book-48/2020-04-14-3730.webp","./media/images/book-49/2022-02-27-2707.webp","./media/images/book-49/2022-02-28-5690.webp","./media/images/book-49/2022-03-01-1393.webp","./media/images/book-49/2022-03-01-7392.webp","./media/images/book-49/2022-03-04-6079.webp","./media/images/book-49/2022-03-10-7017.webp","./media/images/book-49/2022-03-18-4935.webp","./media/images/book-49/2022-03-23-1812.webp","./media/images/book-49/2022-03-30-2109.webp","./media/images/book-49/2022-04-02-2495.webp","./media/images/book-49/2022-04-03-7696.webp","./media/images/book-49/2022-04-05-1888.webp","./media/images/book-49/2022-04-07-1350.webp","./media/images/book-49/2022-04-10-3655.webp","./media/images/book-49/2022-04-14-2394.webp","./media/images/book-49/2022-04-24-2818.webp","./media/images/book-49/2022-04-30-6105.webp","./media/images/book-49/2022-05-21-2285.webp","./media/images/book-49/2022-07-21-2687.webp","./media/images/book-49/2022-07-22-2702.webp","./media/images/edition030/2003-04-25-1151.jpg","./media/images/edition030/2003-05-11-942.jpg","./media/images/edition030/2003-07-18-478.jpg","./media/images/edition030/2003-10-25-551.jpg","./media/images/edition030/2003-10-25-557.jpg","./media/images/edition030/2005-04-19-1286.jpg","./media/images/edition030/2005-04-30-529.jpg","./media/images/edition030/2005-05-10-1326.jpg","./media/images/edition030/2005-06-03-1670.jpg","./media/images/edition030/2006-02-07-1104.jpg","./media/images/edition030/2006-03-27-671.jpg","./media/images/edition030/2006-03-28-1534.jpg","./media/images/edition030/2006-04-03-902.jpg","./media/images/edition030/2006-04-19-908.jpg","./media/images/edition030/2006-05-27-1328-1.jpg","./media/images/edition030/2006-05-27-1328-3.jpg","./media/images/edition030/2006-05-27-1328-4.jpg","./media/images/edition030/2006-08-21-2675.jpg","./media/images/edition030/2006-10-30-1960.jpg","./media/images/edition030/2007-02-19-953.jpg","./media/images/edition030/2007-04-13-1849.jpg","./media/images/edition030/2007-04-26-905.jpg","./media/images/edition030/2018-03-05-3078.jpg","./media/images/edition030/attestat-1190.jpg","./media/images/edition030/attestat-1191.jpg","./media/images/edition031/2016-08-17-6722.jpg","./media/images/edition031/2017-12-01-2776.jpg","./media/images/edition031/2018-01-11-6492.jpg","./media/images/edition031/2018-01-23-4985.jpg","./media/images/edition031/2018-09-26-3571.jpg","./media/images/edition031/2018-09-26-6718.jpg","./media/images/revision033/2018-09-27-6438.jpg","./media/images/edition031/2019-03-25-4496.jpg","./media/images/revision035/2019-06-04-4728.webp","./media/images/edition031/2019-07-26-3354.jpg","./media/images/edition031/2020-02-20-6054.jpg","./media/images/edition031/2020-04-05-4803.jpg","./media/images/edition031/2020-05-02-6900.jpg","./media/images/edition031/2020-05-02-6920.jpg","./media/images/edition031/2020-05-27-4727.jpg","./media/images/edition031/2020-06-05-8342.jpg","./media/images/edition031/2020-07-17-5528.jpg","./media/images/edition031/2020-07-28-2005.jpg","./media/images/edition031/2020-08-04-2261.jpg","./media/images/revision032/2023-04-23-2011.jpg","./media/images/edition031/2024-06-18-4047.jpg","./media/images/new/2006-05-26-1139.webp","./media/images/new/2007-11-24-2551.webp","./media/images/new/2007-12-22-1486.webp","./media/images/new/2008-11-04-1347.webp","./media/images/revision032/2009-11-26-3083.jpg","./media/images/new/2010-01-07-2593.webp","./media/images/new/2017-08-24-9773.webp","./media/images/new/2026-12-14-4845.webp","./media/images/new/2026-12-14-black-cube.webp","./media/images/new27/doctor.jpg","./media/images/new27/formulas.jpg","./media/images/new27/goat.jpg","./media/images/new27/growth.jpg","./media/images/new27/jewels.jpg","./media/images/new27/mirror.jpg","./media/images/new27/umbrella.jpg","./media/images/pro-ai/2023-02-07-3614.webp","./media/images/revision032/2025-03-22-4951.jpg","./media/images/revision032/2025-08-14-2640.jpg","./media/images/pro-ai/2026-03-14-3635.webp","./media/images/revision033/2026-03-31-3799.jpg","./media/images/revision035/2026-05-10-1986.webp","./media/images/revision032/2026-08-20-3798.jpg","./media/images/pro-ai/2026-08-22-6801.webp","./media/images/pro-ai/2026-09-30-2340.webp","./media/images/pro-ai/2026-10-08-1665.webp","./media/images/revision032/2026-10-27-4183.jpg","./media/images/pro-ai/2026-10-29-2850.webp","./media/images/revision034/2026-11-11-3631.jpg","./media/images/pro-ai/2026-11-23-2425.webp","./media/images/revision033/2026-11-30-3712.jpg","./media/images/pro-ai/2026-12-01-7811.webp","./media/images/repair-0211/2016-06-24-3447.webp","./media/images/repair-0211/2017-04-17-10135.webp","./media/images/repair-0211/2017-04-21-4244.webp","./media/images/repair-0211/2017-05-25-3095.webp","./media/images/repair-0211/2018-01-23-6457.webp","./media/images/repair-0211/2020-01-16-6763.webp","./media/images/repair-0212/2003-05-11-619.webp","./media/images/repair-0212/2003-05-11-938.webp","./media/images/repair-0212/2006-04-11-758.webp","./media/images/repair-0212/2017-07-14-4221.webp","./media/images/special/epigraph-0214.webp","./media/images/musicbox/winter-epilogue.jpg","./media/images/uncollected/2014-04-03-3834.webp","./media/images/uncollected/2014-08-27-3513.webp","./media/images/revision034/2016-01-13-11523.jpg","./media/images/uncollected/2016-06-21-4354.webp","./media/images/uncollected/2016-08-18-6270.webp","./media/images/uncollected/2017-08-25-6278.webp","./media/images/uncollected/2018-08-15-5762.webp","./media/images/uncollected/2018-10-05-2669.webp","./media/images/uncollected/2018-10-12-5178.webp","./media/images/revision033/2018-10-25-4263.jpg","./media/images/uncollected/2018-10-25-4590.webp","./media/images/uncollected/2018-10-26-2562.webp","./media/images/uncollected/2018-11-01-4532.webp","./media/images/uncollected/2018-11-02-2751.webp","./media/images/uncollected/2018-11-19-3760.webp","./media/images/uncollected/2019-01-25-6295.webp","./media/images/uncollected/2019-01-31-7239.webp","./media/images/uncollected/2019-02-25-3714.webp","./media/images/uncollected/2019-02-25-4041.webp","./media/images/uncollected/2019-03-27-6835.webp","./media/images/uncollected/2019-03-29-4869.webp","./media/images/uncollected/2019-03-29-4972.webp","./media/images/uncollected/2019-04-01-3085.webp","./media/images/uncollected/2019-04-01-3176.webp","./media/images/uncollected/2019-04-09-3998.webp","./media/images/uncollected/2019-04-15-6161.webp","./media/images/uncollected/2019-04-24-4124.webp","./media/images/uncollected/2019-04-26-5570.webp","./media/images/uncollected/2019-04-26-5700.webp","./media/images/uncollected/2019-06-24-5001.webp","./media/images/uncollected/2019-07-12-3672.webp","./media/images/uncollected/2019-07-17-5986.webp","./media/images/uncollected/2019-07-22-2631.webp","./media/images/uncollected/2019-07-23-2688.webp","./media/images/uncollected/2019-07-23-4953.webp","./media/images/uncollected/2019-07-24-5176.webp","./media/images/uncollected/2019-08-09-4028.webp","./media/images/uncollected/2019-08-16-3214.webp","./media/images/uncollected/2019-08-27-3051.webp","./media/images/uncollected/2019-09-04-1066.webp","./media/images/uncollected/2019-09-12-2574.webp","./media/images/uncollected/2019-09-12-4125.webp","./media/images/uncollected/2019-09-19-3073.webp","./media/images/uncollected/2019-09-24-2624.webp","./media/images/uncollected/2019-09-30-5469.webp","./media/images/uncollected/2019-10-01-6492.webp","./media/images/uncollected/2019-10-09-4203.webp","./media/images/uncollected/2020-01-23-5694.webp","./media/images/uncollected/2020-01-23-5784.webp","./media/images/uncollected/2020-01-30-4202.webp","./media/images/uncollected/2020-02-28-3302.webp","./media/images/uncollected/2020-03-13-4060.webp","./media/images/uncollected/2020-03-14-4686.webp","./media/images/uncollected/2020-04-02-6173.webp","./media/images/uncollected/2020-04-08-91.webp","./media/images/uncollected/2020-04-16-2010.webp","./media/images/uncollected/2020-04-20-4914.webp","./media/images/uncollected/2020-05-15-2913.webp","./media/images/revision035/2020-05-18-2861.webp","./media/images/uncollected/2020-06-24-6573.webp","./media/images/uncollected/2020-07-01-4847.webp","./media/images/uncollected/2020-07-02-4252.webp","./media/images/uncollected/2020-07-02-4850.webp","./media/images/uncollected/2020-07-04-7972.webp","./media/images/uncollected/2020-07-05-2521.webp","./media/images/uncollected/2020-07-07-8232.webp","./media/images/uncollected/2020-07-16-1610.webp","./media/images/uncollected/2020-07-16-3680.webp","./media/images/uncollected/2020-07-17-5173.webp","./media/images/revision032/2020-07-19-1447.jpg","./media/images/uncollected/2020-07-23-5155.webp","./media/images/uncollected/2020-07-29-6119.webp","./media/images/uncollected/2020-08-04-3020.webp","./media/images/uncollected/2020-10-10-3259.webp","./media/images/uncollected/2020-10-20-3922.webp","./media/images/uncollected/2020-10-22-7579.webp","./media/images/uncollected/2020-11-05-3866.webp","./media/images/uncollected/2020-11-16-5068.webp","./media/images/uncollected/2020-11-22-3901.webp","./media/images/uncollected/2020-12-19-3207.webp","./media/images/uncollected/2021-11-19-3427.webp","./media/images/uncollected/2022-01-11-3883.webp","./media/images/uncollected/2022-02-04-2564.webp","./media/images/uncollected/2022-02-22-3088.webp","./media/images/uncollected/2022-04-22-2037.webp","./media/images/uncollected/2022-06-10-932.webp","./media/images/uncollected/2022-08-19-2571.webp","./media/images/uncollected/2022-08-25-4321.webp","./media/images/uncollected/2022-12-13-3195.webp","./media/images/uncollected/2023-02-14-3222.webp","./media/images/uncollected/2023-02-21-3027.webp","./media/images/uncollected/2023-03-08-3848.webp","./media/images/uncollected/2023-03-16-3258.webp","./media/images/uncollected/2023-03-18-3164.webp","./media/images/uncollected/2023-04-16-5655.webp","./media/images/uncollected/2023-04-17-2019.webp","./media/images/uncollected/2023-04-24-1975.webp","./media/images/uncollected/2023-04-27-1935.webp","./media/images/uncollected/2023-04-28-2575.webp","./media/images/uncollected/2023-06-06-2158.webp","./media/images/uncollected/2023-06-07-1980.webp","./media/images/uncollected/2023-06-20-1699.webp","./media/images/uncollected/2023-08-02-2839.webp","./media/images/uncollected/2023-09-06-2542.webp","./media/images/uncollected/2023-09-21-1712.webp","./media/images/uncollected/2023-10-06-3574.webp","./media/images/uncollected/2023-11-06-3874.webp","./media/images/uncollected/2023-11-14-2772.webp","./media/images/uncollected/2023-11-15-3303.webp","./media/images/uncollected/2023-11-23-2970.webp","./media/images/uncollected/2023-11-27-3363.webp","./media/images/uncollected/2023-11-30-3552.webp","./media/images/uncollected/2023-12-04-2775.webp","./media/images/uncollected/2023-12-07-2034.webp","./media/images/uncollected/2023-12-08-2706.webp","./media/images/uncollected/2023-12-09-2394.webp","./media/images/uncollected/2023-12-26-4676.webp","./media/images/uncollected/2023-12-28-2251.webp","./media/images/uncollected/2024-02-21-2944.webp","./media/images/uncollected/2024-02-29-2290.webp","./media/images/uncollected/2024-03-03-4987.webp","./media/images/uncollected/2024-05-14-2366.webp","./media/images/uncollected/2024-05-30-5089.webp","./media/images/uncollected/2024-06-14-1471.webp","./media/images/uncollected/2024-06-28-1881.webp","./media/images/uncollected/2024-07-04-1957.webp","./media/images/uncollected/2024-07-24-4208.webp","./media/images/uncollected/2024-08-06-1493.webp","./media/images/uncollected/2024-08-14-1611.webp","./media/images/uncollected/2024-11-30-3640.webp","./media/images/uncollected/2024-12-29-2115.webp","./media/images/uncollected/2025-01-10-2825.webp","./media/images/uncollected/2025-01-10-2873.webp","./media/images/uncollected/2025-01-10-7084.webp","./media/images/revision033/2025-01-24-3906.jpg","./media/images/revision034/2025-01-28-3474.jpg","./media/images/revision032/2025-01-28-6375.jpg","./media/images/uncollected/2025-01-31-3136.webp","./media/images/revision033/2025-02-06-2931.jpg","./media/images/revision032/2025-02-11-2123.jpg","./media/images/revision032/2025-02-14-3162.jpg","./media/images/revision032/2025-03-17-1299.jpg","./media/images/revision032/2025-03-23-3393.jpg","./media/images/revision032/2025-03-28-1967.jpg","./media/images/uncollected/2025-03-31-5131.webp","./media/images/revision032/2025-04-07-6218.jpg","./media/images/revision032/2025-04-18-7503.jpg","./media/images/revision032/2025-05-17-2329.jpg","./media/images/revision032/2025-05-19-1813.jpg","./media/images/revision032/2025-05-24-2858.jpg","./media/images/revision032/2025-05-31-7183.jpg","./media/images/uncollected/2025-06-03-3656.webp","./media/images/revision032/2025-06-11-5671.jpg","./media/images/revision032/2025-06-21-4687.jpg","./media/images/revision032/2025-06-22-2843.jpg","./media/images/uncollected/2025-06-29-2196.webp","./media/images/revision032/2025-06-29-4810.jpg","./media/images/revision033/2025-07-01-6752.jpg","./media/images/revision032/2025-07-08-4582.jpg","./media/images/revision033/2025-07-18-2248.jpg","./media/images/revision032/2025-07-27-3696.jpg","./media/images/revision034/2025-08-01-4184.jpg","./media/images/revision032/2025-08-01-7069.jpg","./media/images/revision033/2025-08-04-2543.jpg","./media/images/revision032/2025-08-05-3274.jpg","./media/images/revision032/2025-08-08-1794.jpg","./media/images/revision032/2025-08-12-7372.jpg","./media/images/uncollected/2025-08-13-4991.webp","./media/images/revision032/2025-08-28-7246.jpg","./media/images/revision032/2025-09-02-3797.jpg","./media/images/revision034/2025-10-10-2634.jpg","./media/images/revision033/2025-10-24-6040.jpg","./media/images/uncollected/2025-11-11-6138.webp","./media/images/uncollected/2025-11-11-6400.webp","./media/images/revision032/2025-12-11-3527.jpg","./media/images/revision033/2025-12-17-2292.jpg","./media/images/revision032/2025-12-19-2444.jpg","./media/images/uncollected/2026-03-05-2724.webp","./media/images/uncollected/2026-05-04-4404.webp","./media/images/uncollected/2026-08-08-2545.webp","./media/images/uncollected/2026-10-02-2517.webp","./media/images/uncollected/2026-10-09-5922.webp","./media/images/uncollected/2026-10-16-540.webp","./media/images/uncollected/2026-10-19-1794.webp","./media/images/uncollected/2026-10-21-3421.webp","./media/images/uncollected/2026-10-30-2967.webp","./media/images/revision033/2026-11-10-4772.jpg","./media/images/uncollected/2026-11-12-8524.webp","./media/images/revision032/2026-11-15-3246.jpg","./media/images/uncollected/2026-11-16-3841.webp","./media/images/uncollected/2026-11-21-2326.webp","./media/images/uncollected/2026-12-04-3030.webp","./media/images/revision034/2026-12-08-6028.jpg","./media/images/uncollected/2026-12-09-2199.webp","./media/images/uncollected/2026-12-10-6057.webp","./media/images/uncollected/2026-12-14-3712.webp","./media/images/revision040/2016-06-24-3372.jpg","./media/images/revision037/2022-09-11-4429.jpg","./media/images/revision037/2020-07-07-8251.jpg","./media/images/revision037/2018-08-30-6540.jpg","./media/images/revision037/2008-04-25-944.jpg","./media/images/revision037/2022-03-28-6204.jpg","./media/images/revision037/attestat-1187.jpg","./media/images/revision037/local-effects-2026.jpg","./media/audio/pro-ai/2025-08-14-2640-8281776-267d4b22.mp3","./media/audio/book-47/2014-04-03-4312-3920372-99427245.mp3","./media/audio/dec19/clash.mp3","./media/audio/dec19/tomorrow.mp3","./media/audio/dec19/2026-03-14-3635.mp3","./media/audio/dec19/2020-12-25-1711.mp3","./media/audio/dec19/2018-08-21-9312.mp3","./media/audio/dec19/2023-11-30-3552.mp3","./media/audio/dec19/2026-10-09-5922.mp3","./media/audio/dec19/2025-12-11-3527.mp3","./media/audio/dec19/2024-07-04-1957.mp3","./media/audio/dec19/2024-08-14-1611.mp3","./media/audio/dec19/2016-01-29-7021.mp3","./media/audio/dec19/2025-08-01-4184.mp3","./media/audio/dec19/2023-11-14-2772.mp3","./media/audio/dec19/2025-01-31-3136.mp3","./media/audio/dec19/2025-07-01-6752.mp3","./media/audio/dec19/2006-05-26-1139.mp3","./media/audio/dec19/2026-03-31-3799.mp3","./media/audio/dec19/2018-08-03-3359.mp3","./media/audio/dec19/2025-10-24-6040.mp3","./media/images/music46/2025-02-25-2176.jpg","./media/audio/dec19/kassandrion.mp3","./media/images/music46/2024-09-10-1423.jpg","./media/audio/dec19/16.mp3","./media/images/music46/2013-07-16-4302.jpg","./media/audio/dec19/2013-07-16-4302.mp3","./media/images/music46/2025-06-03-6925.jpg","./media/audio/dec19/2025-06-03-6925.mp3","./media/images/music46/2023-12-01-3316.jpg","./media/audio/dec19/2023-12-01-3316.mp3","./media/images/music46/2025-10-03-5463.jpg","./media/audio/dec19/2025-10-03-5463.mp3","./media/images/music46/2026-09-25-6004.jpg","./media/audio/dec19/2026-09-25-6004.mp3","./media/images/music46/2025-02-20-4154.jpg","./media/audio/dec19/2025-02-20-4154.mp3","./media/images/music46/2003-05-13-1208.jpg","./media/audio/dec19/2003-05-13-1208.mp3","./media/images/music46/2025-08-05-1791.jpg","./media/images/music46/2018-04-13-3954.jpg","./media/images/music46/2020-01-16-6977.jpg","./media/audio/dec19/2020-01-16-6977.mp3","./media/images/music46/2019-05-17-4067.jpg","./media/audio/dec19/2019-05-17-4067.mp3","./media/images/music46/2018-08-09-3537.jpg","./media/images/music46/2018-08-17-5258.jpg","./media/images/music46/2025-02-23-3879.jpg","./media/audio/dec19/2025-02-23-3879.mp3","./media/audio/originals/279.mp3","./media/audio/originals/1319.mp3","./media/audio/dec20/prosnis-i-zhuy.mp3","./media/images/dec20/prosnis-i-zhuy.jpg"];
  const set=(state,detail)=>{document.documentElement.dataset.yuchOffline=state;document.documentElement.dataset.yuchOfflineDetail=detail||'';};
  const version=controller=>new Promise(resolve=>{if(!controller)return resolve(null);const channel=new MessageChannel();const timer=setTimeout(()=>{channel.port1.close();resolve(null);},1500);channel.port1.onmessage=e=>{clearTimeout(timer);channel.port1.close();resolve(e.data);};try{controller.postMessage('YUCH_VERSION',[channel.port2]);}catch(e){clearTimeout(timer);resolve(null);}});
  let reg=null,refreshing=null,warmed=false,inspection=null;
