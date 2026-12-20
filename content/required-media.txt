@@ -466,3 +466,7 @@
 ./media/images/music46/2018-08-17-5258.jpg
 ./media/images/music46/2025-02-23-3879.jpg
 ./media/audio/dec19/2025-02-23-3879.mp3
+./media/audio/originals/279.mp3
+./media/audio/originals/1319.mp3
+./media/audio/dec20/prosnis-i-zhuy.mp3
+./media/images/dec20/prosnis-i-zhuy.jpg
